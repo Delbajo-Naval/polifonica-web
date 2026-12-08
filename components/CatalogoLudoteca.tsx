@@ -83,11 +83,11 @@ function Chip({ activo, onClick, children }: { activo: boolean; onClick: () => v
       type="button"
       onClick={onClick}
       aria-pressed={activo}
-      className="min-h-10 px-4 py-1.5 rounded-full text-sm font-medium border transition-colors"
+      className="min-h-10 px-4 py-1.5 rounded-full text-[15px] border-[1.5px] transition-colors cursor-pointer"
       style={
         activo
-          ? { backgroundColor: "#5A3E6B", borderColor: "#5A3E6B", color: "#fff" }
-          : { backgroundColor: "#fff", borderColor: "#D2D5F4", color: "#343434" }
+          ? { backgroundColor: "#5B3F9A", borderColor: "#5B3F9A", color: "#FFFAF1" }
+          : { backgroundColor: "transparent", borderColor: "#E1D8EF", color: "#2A2140" }
       }
     >
       {children}
@@ -98,7 +98,7 @@ function Chip({ activo, onClick, children }: { activo: boolean; onClick: () => v
 function Fila({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-4">
-      <span className="text-sm font-semibold sm:w-32 sm:pt-2.5 shrink-0" style={{ color: "#B5477A" }}>
+      <span className="text-sm font-bold sm:w-32 sm:pt-2.5 shrink-0" style={{ color: "#6B5F86" }}>
         {label}
       </span>
       <div className="flex flex-wrap gap-2 flex-1">{children}</div>
@@ -114,10 +114,10 @@ function Tarjeta({ j }: { j: Juego }) {
   ].filter(Boolean);
   return (
     <article
-      className="rounded-xl bg-white p-4 border"
-      style={{ borderColor: "#E7E2F3", borderLeft: `6px solid ${d ? d.color : "#D2D5F4"}` }}
+      className="rounded-lg p-3 border"
+      style={{ backgroundColor: "#FFFAF1", borderColor: "#E1D8EF", borderLeft: `8px solid ${d ? d.color : "#CFC8DA"}` }}
     >
-      <h4 className="font-[family-name:var(--font-playfair)] text-lg font-bold leading-snug" style={{ color: "#343434" }}>
+      <h4 className="text-base font-bold leading-tight" style={{ color: "#2A2140" }}>
         {j.bgg ? (
           <a href={j.bgg} target="_blank" rel="noopener noreferrer" className="hover:underline">
             {j.nombre}
@@ -127,35 +127,53 @@ function Tarjeta({ j }: { j: Juego }) {
         )}
       </h4>
       {j.nombreBGG && (
-        <p className="text-xs mt-0.5" style={{ color: "#343434", opacity: 0.55 }}>
+        <p className="text-[13px] mt-0.5" style={{ color: "#6B5F86" }}>
           {j.nombreBGG}
         </p>
       )}
       {meta.length > 0 && (
-        <p className="text-sm mt-1" style={{ color: "#343434", opacity: 0.7 }}>
+        <p className="text-[13px] mt-1" style={{ color: "#6B5F86" }}>
           {meta.join(" · ")}
         </p>
       )}
       {j.descripcion && (
-        <p className="text-sm leading-relaxed mt-2" style={{ color: "#343434", opacity: 0.85 }}>
+        <p className="text-sm leading-snug mt-1.5" style={{ color: "#2A2140" }}>
           {j.descripcion}
         </p>
       )}
       {(j.tipos.length > 0 || j.edades.length > 0) && (
         <div className="flex flex-wrap gap-1.5 mt-3">
           {j.tipos.map((t) => (
-            <span key={t} className="text-xs px-2.5 py-0.5 rounded-full" style={{ backgroundColor: "#F6F3ED", color: "#343434" }}>
+            <span key={t} className="text-[13px] px-2 py-px rounded-full" style={{ backgroundColor: "#F3EFFA", color: "#2A2140" }}>
               {t}
             </span>
           ))}
           {j.edades.map((e) => (
-            <span key={e} className="text-xs px-2.5 py-0.5 rounded-full" style={{ backgroundColor: "#D2D5F4", color: "#5A3E6B" }}>
+            <span key={e} className="text-[13px] px-2 py-px rounded-full" style={{ backgroundColor: "#EFE6FB", color: "#5B3F9A" }}>
               {EDADES[e] ?? e}
             </span>
           ))}
         </div>
       )}
     </article>
+  );
+}
+
+export function Estante() {
+  const cuenta = (k: "L" | "M" | "P") => JUEGOS.filter((j) => j.dureza === k).length;
+  const claro = { L: "#BFE3C8", M: "#F2D78F", P: "#ECAAAA" } as const;
+  return (
+    <div className="flex h-[72px] mt-6 rounded-[10px] overflow-hidden" style={{ boxShadow: "0 10px 0 -4px rgba(0,0,0,.13)" }} aria-label="La ludoteca por dureza">
+      {(["L", "M", "P"] as const).map((k) => (
+        <div
+          key={k}
+          className="flex items-end px-2.5 py-2 text-sm font-bold whitespace-nowrap overflow-hidden"
+          style={{ flexGrow: cuenta(k), backgroundColor: claro[k], color: "#2A2140" }}
+        >
+          {DUREZAS[k].label} {cuenta(k)}
+        </div>
+      ))}
+    </div>
   );
 }
 
@@ -198,8 +216,6 @@ export default function CatalogoLudoteca() {
   }, [agrupar, busqueda, filtrados, q]);
 
   const hayFiltros = q || rangos.size || durezas.size || edades.size || tipos.size;
-  const cuenta = (k: "L" | "M" | "P") => JUEGOS.filter((j) => j.dureza === k).length;
-
   const limpiar = () => {
     setQ("");
     setRangos(new Set());
@@ -210,40 +226,28 @@ export default function CatalogoLudoteca() {
 
   return (
     <div>
-      {/* Estante por dureza */}
-      <div className="flex h-14 rounded-xl overflow-hidden mb-10" aria-label="La ludoteca por dureza">
-        {(["L", "M", "P"] as const).map((k) => (
-          <div
-            key={k}
-            className="flex items-end px-3 py-2 text-sm font-semibold whitespace-nowrap overflow-hidden"
-            style={{ flexGrow: cuenta(k), backgroundColor: DUREZAS[k].color, color: "#343434" }}
-          >
-            {DUREZAS[k].label} {cuenta(k)}
-          </div>
-        ))}
-      </div>
-
       {/* Filtros */}
-      <div className="rounded-2xl bg-white border p-5 sm:p-6 mb-10 flex flex-col gap-4" style={{ borderColor: "#D2D5F4" }}>
+      <div className="border-b px-[max(5vw,16px)] py-8 mb-10" style={{ backgroundColor: "#FFFAF1", borderColor: "#E1D8EF" }}>
+      <div className="max-w-[1240px] mx-auto flex flex-col gap-4">
         <div className="flex flex-col sm:flex-row gap-3">
           <label className="relative flex-1">
             <span className="sr-only">Buscar un juego</span>
-            <Search size={18} className="absolute left-3 top-1/2 -translate-y-1/2" style={{ color: "#B5477A" }} />
+            <Search size={18} className="absolute left-3 top-1/2 -translate-y-1/2" style={{ color: "#8E72C9" }} />
             <input
               type="search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
               placeholder="Buscá por nombre o descripción…"
               className="w-full min-h-11 pl-10 pr-3 rounded-xl border text-base"
-              style={{ borderColor: "#D2D5F4", backgroundColor: "#F6F3ED", color: "#343434" }}
+              style={{ borderColor: "#E1D8EF", backgroundColor: "#F3EFFA", color: "#2A2140" }}
             />
           </label>
           {hayFiltros ? (
             <button
               type="button"
               onClick={limpiar}
-              className="min-h-11 px-5 rounded-full text-sm font-semibold border-2 inline-flex items-center gap-1.5 justify-center"
-              style={{ borderColor: "#B5477A", color: "#B5477A" }}
+              className="min-h-11 px-5 rounded-[10px] text-sm font-bold border-[1.5px] inline-flex items-center gap-1.5 justify-center cursor-pointer"
+              style={{ borderColor: "#E1D8EF", color: "#2A2140" }}
             >
               <X size={16} /> Limpiar filtros
             </button>
@@ -282,35 +286,37 @@ export default function CatalogoLudoteca() {
           <select
             value={agrupar}
             onChange={(e) => setAgrupar(e.target.value as Agrupar)}
-            className="min-h-10 px-3 rounded-xl border text-base"
-            style={{ borderColor: "#D2D5F4", color: "#343434" }}
+            className="min-h-11 px-3 rounded-[10px] border-[1.5px] text-base"
+            style={{ borderColor: "#E1D8EF", backgroundColor: "#F3EFFA", color: "#2A2140" }}
           >
             <option value="tipo">Tipo</option>
             <option value="dureza">Dureza</option>
             <option value="jugadores">Cantidad de jugadores</option>
             <option value="edad">Grupo etario</option>
           </select>
-          <span className="text-sm font-semibold self-center" style={{ color: "#343434", opacity: 0.6 }}>
+          <span className="text-sm font-bold self-center" style={{ color: "#6B5F86" }}>
             {filtrados.length} de {JUEGOS.length} juegos
           </span>
         </Fila>
       </div>
+      </div>
 
       {/* Lista */}
+      <div className="max-w-[1240px] mx-auto px-[max(5vw,16px)] pb-16">
       {grupos.length === 0 ? (
-        <p className="text-lg py-10 text-center" style={{ color: "#343434", opacity: 0.6 }}>
+        <p className="text-lg py-10" style={{ color: "#6B5F86" }}>
           Ningún juego cumple esos filtros.
         </p>
       ) : (
         grupos.map(([titulo, lista]) => (
-          <section key={titulo} className="mb-12">
-            <h3 className="font-[family-name:var(--font-playfair)] text-2xl sm:text-3xl font-bold mb-5 flex items-baseline gap-3" style={{ color: "#5A3E6B" }}>
+          <section key={titulo} className="mb-9">
+            <h3 className="text-[28px] font-semibold mb-3.5 flex items-baseline gap-2.5 leading-none" style={{ color: "#5B3F9A", fontFamily: "var(--font-fredoka)" }}>
               {titulo}
-              <span className="text-base font-semibold" style={{ color: "#B5477A", fontFamily: "var(--font-plus-jakarta)" }}>
+              <span className="text-[15px] font-bold" style={{ color: "#6B5F86", fontFamily: "var(--font-nunito)" }}>
                 {lista.length}
               </span>
             </h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid gap-2.5" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 260px), 1fr))" }}>
               {[...lista]
                 .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
                 .map((j) => (
@@ -320,6 +326,7 @@ export default function CatalogoLudoteca() {
           </section>
         ))
       )}
+      </div>
     </div>
   );
 }
