@@ -81,13 +81,11 @@ export default function Ludoteca() {
             Una colección en permanente crecimiento, con juegos seleccionados para crear experiencias de encuentro, aprendizaje y diversión.
           </p>
           <a
-            href="https://boardgamegeek.com/collection/user/Polifonica?gallery=large&sortdir=asc&rankobjecttype=subtype&rankobjectid=1&columns=title%7Cthumbnail%7Cstatus%7Cversion%7Clastmodified%7Cacquisitiondate%7Cpostdate%7Crank%7Crating%7Cavgrating%7Cnumvoters%7Cplays%7Ccomment%7Cavgweight&geekranks=Board%20Game%20Rank&own=1&objecttype=thing&ff=1&subtype=boardgame"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/ludoteca"
             className="inline-block text-sm font-semibold px-4 py-1.5 rounded-full transition-opacity hover:opacity-75"
             style={{ backgroundColor: '#D2D5F4', color: '#5A3E6B' }}
           >
-            Más de 150 juegos disponibles →
+            Más de 200 juegos: mirá el catálogo →
           </a>
         </div>
 
@@ -134,13 +132,11 @@ export default function Ludoteca() {
               Quiero sumar un juego
             </a>
             <a
-              href="https://boardgamegeek.com/collection/user/Polifonica?gallery=large&sortdir=asc&rankobjecttype=subtype&rankobjectid=1&columns=title%7Cthumbnail%7Cstatus%7Cversion%7Clastmodified%7Cacquisitiondate%7Cpostdate%7Crank%7Crating%7Cavgrating%7Cnumvoters%7Cplays%7Ccomment%7Cavgweight&geekranks=Board%20Game%20Rank&own=1&objecttype=thing&ff=1&subtype=boardgame"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/ludoteca"
               className="text-sm font-semibold px-5 py-2.5 rounded-full text-center transition-opacity hover:opacity-80"
               style={{ backgroundColor: '#D2D5F4', color: '#5A3E6B' }}
             >
-              Ver catálogo en BGG
+              Ver la ludoteca completa
             </a>
           </div>
         </div>

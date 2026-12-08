@@ -1,0 +1,3300 @@
+[
+ {
+  "nombre": "¿Qué Hace un Hombre con una Sardina en la Cabeza?",
+  "jugadores": [
+   1,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura",
+   "Party"
+  ],
+  "descripcion": "Respondé consignas absurdas y armá respuestas creativas en un juego de humor y conversación.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/363182"
+ },
+ {
+  "nombre": "¿Sos un robot?",
+  "jugadores": [
+   2,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Hay robots entre nosotros: partidas de 2 a 5 minutos para distinguir la inteligencia artificial de la humanidad.",
+  "edades": []
+ },
+ {
+  "nombre": "7 Wonders Duel",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 2.23,
+  "dureza": "M",
+  "tipos": [
+   "Draft",
+   "Cartas y filler"
+  ],
+  "descripcion": "Desarrollá una civilización en tres eras mediante cartas, maravillas y una carrera militar o científica para dos personas.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/173346"
+ },
+ {
+  "nombre": "7 Wonders: Architects",
+  "jugadores": [
+   2,
+   7
+  ],
+  "peso": 1.38,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Construí una maravilla de la antigüedad reuniendo recursos y cartas en una versión ágil de 7 Wonders.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/346703"
+ },
+ {
+  "nombre": "A Fake Artist Goes to New York",
+  "jugadores": [
+   5,
+   10
+  ],
+  "peso": 1.09,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Todos dibujan una palabra secreta, excepto una persona que improvisa; el grupo debe descubrir quién es.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/135779"
+ },
+ {
+  "nombre": "Academia Abstracta",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler",
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Juego artístico de control de áreas con cartas: en tres rondas pintás lienzos en una zona compartida y sumás puntos por colores y patrones según las cartas de profesor, ejercicio e inspiración.",
+  "edades": []
+ },
+ {
+  "nombre": "Age of War",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 1.15,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Conquista territorios haciendo coincidir los símbolos de los dados. ¡Los continentes son los que más valen!",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Akropolis",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.82,
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Construí una ciudad griega en varios niveles y organizá sus barrios para maximizar la puntuación.",
+  "edades": [
+   "adultos",
+   "adolescentes"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/357563"
+ },
+ {
+  "nombre": "All Aboard!",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.71,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cartas y filler"
+  ],
+  "descripcion": "Ubicá animales en barcos y equilibrá su peso mientras intentás embarcar conjuntos valiosos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/402674"
+ },
+ {
+  "nombre": "Arboretum",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.11,
+  "dureza": "M",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Jugá cartas de árboles para formar senderos y decidir qué secuencias puntuarán al final.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/140934"
+ },
+ {
+  "nombre": "ArcheOlogic",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.44,
+  "dureza": "M",
+  "tipos": [
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Usá deducción y un visor de pistas para localizar y reconstruir una antigua ciudad subterránea.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/386148"
+ },
+ {
+  "nombre": "Ark Nova",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.8,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Diseñá y administrá un zoológico moderno, alojá animales y financiá proyectos de conservación.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/342942"
+ },
+ {
+  "nombre": "Arkham Horror (3ª edición)",
+  "jugadores": [
+   1,
+   6
+  ],
+  "dureza": "P",
+  "tipos": [
+   "Temático (ameritrash)",
+   "Cooperativo",
+   "Narrativo"
+  ],
+  "descripcion": "Investigadores en el Arkham de 1926 juntan pistas, enfrentan monstruos y cooperan para frenar a un Primigenio antes de que despierte.",
+  "edades": []
+ },
+ {
+  "nombre": "Astérix y compañía",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Enfrentamientos de cartas con los personajes de Astérix para ganar álbumes; gana quien junta 50 sestercios.",
+  "edades": []
+ },
+ {
+  "nombre": "Azul Mini",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.77,
+  "dureza": "L",
+  "tipos": [
+   "Abstracto"
+  ],
+  "descripcion": "Completá patrones de mosaicos con azulejos de colores en una versión compacta de Azul.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/230802"
+ },
+ {
+  "nombre": "Azul: Pavellón de Verano Mini",
+  "nombreBGG": "Azul: Summer Pavilion",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.08,
+  "dureza": "M",
+  "tipos": [
+   "Abstracto"
+  ],
+  "descripcion": "Elegí azulejos de colores y completá estrellas en tu tablero durante seis rondas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/287954"
+ },
+ {
+  "nombre": "Bar Bestial",
+  "nombreBGG": "Beasty Bar",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.41,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Jugá animales con habilidades para avanzar en una fila y conseguir entrar al club.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/165950"
+ },
+ {
+  "nombre": "Berlin 1960",
+  "jugadores": [
+   4,
+   8
+  ],
+  "peso": 2.33,
+  "dureza": "M",
+  "tipos": [
+   "Deducción y roles ocultos",
+   "Party"
+  ],
+  "descripcion": "Espionaje y roles ocultos enfrentan a la KGB y la CIA en el Berlín de la Guerra Fría.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/457568"
+ },
+ {
+  "nombre": "Bichos",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.02,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Competí por reunir bichos y aprovechá sus combinaciones en un juego rápido de cartas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/339214"
+ },
+ {
+  "nombre": "Black Orchestra",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 2.42,
+  "dureza": "M",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Blood Rage",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.88,
+  "dureza": "M",
+  "tipos": [
+   "Temático (ameritrash)",
+   "Draft"
+  ],
+  "descripcion": "Liderá un clan vikingo, saqueá territorios y buscá gloria antes del Ragnarök.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/170216"
+ },
+ {
+  "nombre": "Brass: Birmingham",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 3.86,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Desarrollá redes industriales, producí bienes y comerciá carbón y hierro en la Inglaterra del siglo XIX.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/224517"
+ },
+ {
+  "nombre": "Break the Code",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.7,
+  "dureza": "L",
+  "tipos": [
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Deducí el código numérico de la otra persona haciendo preguntas y descartando posibilidades.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/227466"
+ },
+ {
+  "nombre": "Breton",
+  "jugadores": [
+   1,
+   8
+  ],
+  "peso": 2,
+  "dureza": "M",
+  "tipos": [
+   "Narrativo",
+   "Cartas y filler"
+  ],
+  "descripcion": "Juego de estrategia y planificación en el que las decisiones de desarrollo y puntuación determinan quién prospera.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341795"
+ },
+ {
+  "nombre": "Café",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.06,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Cultivá, procesá y distribuí café a lo largo de una cadena productiva representada con cartas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/284936"
+ },
+ {
+  "nombre": "Carcassonne Big Box 6",
+  "nombreBGG": "Carcassonne Big Box 6",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 1.94,
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Una caja de Carcassonne con el juego base y numerosas losetas y módulos para ampliar las partidas.",
+  "edades": [
+   "adolescentes"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/230914"
+ },
+ {
+  "nombre": "Carcassonne Big Box 7",
+  "nombreBGG": "Carcassonne Big Box 6",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 1.96,
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Una edición grande de Carcassonne que reúne el juego base y módulos adicionales para personalizar la partida.",
+  "edades": [
+   "adolescentes"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/364405"
+ },
+ {
+  "nombre": "Carrera Loca",
+  "jugadores": [
+   2,
+   null
+  ],
+  "peso": 1.22,
+  "dureza": "L",
+  "tipos": [
+   "Carreras",
+   "Party"
+  ],
+  "descripcion": "¿Qué mascota cruzará primero la línea de meta? ¿Quién será descalificado?",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Castle Combo",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.74,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Combiná personajes del pueblo y del castillo en una cuadrícula para formar combinaciones que den puntos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/416851"
+ },
+ {
+  "nombre": "Cat in the Box: Deluxe Edition",
+  "nombreBGG": "Cat in the Box",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 2.05,
+  "dureza": "M",
+  "tipos": [
+   "Bazas"
+  ],
+  "descripcion": "Jugá bazas sin conocer el palo de tus propias cartas hasta el momento de jugarlas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/345972"
+ },
+ {
+  "nombre": "Catan",
+  "jugadores": [
+   3,
+   4
+  ],
+  "peso": 2.28,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Intercambiá recursos, construí caminos y poblados y competí por desarrollar la isla de Catán.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/13"
+ },
+ {
+  "nombre": "Catan: Energías",
+  "nombreBGG": "Catan: New Energies",
+  "jugadores": [
+   3,
+   4
+  ],
+  "peso": 2.21,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Desarrollá Catán mientras elegís entre energía fósil y fuentes limpias, con consecuencias para el futuro.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/408727"
+ },
+ {
+  "nombre": "Cazabombas",
+  "nombreBGG": "Bomb Busters",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 2.01,
+  "dureza": "M",
+  "tipos": [
+   "Cooperativo",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Cooperá para desactivar bombas comunicando pistas numéricas y cortando los cables correctos.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/413246"
+ },
+ {
+  "nombre": "Cities USA",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.4,
+  "dureza": "M",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Diseñá una ciudad estadounidense colocando edificios, parques y caminos para cumplir objetivos urbanos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/457571"
+ },
+ {
+  "nombre": "Ciudadelas (2000)",
+  "nombreBGG": "Citadels",
+  "jugadores": [
+   2,
+   8
+  ],
+  "peso": 2.05,
+  "dureza": "M",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Elegí personajes con poderes secretos y construí distritos para crear la ciudad más prestigiosa.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/478"
+ },
+ {
+  "nombre": "Ciudadelas (2016)",
+  "nombreBGG": "Citadels",
+  "jugadores": [
+   2,
+   8
+  ],
+  "peso": 2.05,
+  "dureza": "M",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Elegí personajes con poderes secretos y construí distritos para crear la ciudad más prestigiosa.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/205398"
+ },
+ {
+  "nombre": "Clank!: Catacumbas",
+  "nombreBGG": "Clank!: Catacombs",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.49,
+  "dureza": "M",
+  "tipos": [
+   "Construcción de mazos",
+   "Temático (ameritrash)"
+  ],
+  "descripcion": "Explorá catacumbas, reuní tesoros y escapá de un dragón con construcción de mazo y riesgo creciente.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/365717"
+ },
+ {
+  "nombre": "Clase B",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 2,
+  "dureza": "M",
+  "tipos": [
+   "Bazas",
+   "Cartas y filler"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Classic Art",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 2.08,
+  "dureza": "M",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Adiviná cómo cambiará el valor de las obras de arte y apostá por las pinturas que dominarán el mercado.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/344"
+ },
+ {
+  "nombre": "Codex Naturalis",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.76,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Construí un manuscrito colocando cartas de plantas, animales, insectos y hongos con superposición estratégica.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/314503"
+ },
+ {
+  "nombre": "Código Enigma",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.13,
+  "dureza": "M",
+  "tipos": [
+   "Deducción y roles ocultos",
+   "Cartas y filler"
+  ],
+  "descripcion": "Descifrá códigos y resolvé desafíos de lógica en una competencia de deducción numérica.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/209976"
+ },
+ {
+  "nombre": "Código Secreto",
+  "nombreBGG": "Codenames",
+  "jugadores": [
+   2,
+   8
+  ],
+  "peso": 1.25,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Dá pistas de una palabra para que tu equipo encuentre sus agentes antes que el equipo rival.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/178900"
+ },
+ {
+  "nombre": "Código Secreto Duo",
+  "nombreBGG": "Codenames: Duet",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 1.36,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Cooperá para identificar a todos los agentes usando pistas de una palabra y una cuadrícula compartida.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/224037"
+ },
+ {
+  "nombre": "Coffee Rush",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.8,
+  "dureza": "L",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Prepará bebidas a toda velocidad para cumplir pedidos y evitar que se acumule la fila de clientes.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/377061"
+ },
+ {
+  "nombre": "Contame",
+  "jugadores": [
+   1,
+   6
+  ],
+  "peso": 1,
+  "dureza": "L",
+  "tipos": [
+   "Narrativo",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Creá relatos a partir de cartas e imágenes en una propuesta de narración compartida.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/244612"
+ },
+ {
+  "nombre": "Contame: Inicios",
+  "jugadores": [
+   1,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Narrativo",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Inventá historias sobre comienzos y orígenes usando disparadores y cartas narrativas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341823"
+ },
+ {
+  "nombre": "Contame: Terror",
+  "jugadores": [
+   1,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Narrativo",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Construí relatos de terror en grupo a partir de cartas, situaciones y giros inesperados.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/372202"
+ },
+ {
+  "nombre": "Control-Z",
+  "jugadores": [
+   1,
+   1
+  ],
+  "peso": 2.5,
+  "dureza": "M",
+  "tipos": [
+   "Narrativo"
+  ],
+  "descripcion": "Una persona superviviente intenta escapar de un mundo invadido por zombis controlados por inteligencia artificial.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/456340"
+ },
+ {
+  "nombre": "Covenant",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.76,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Ayudá a los enanos a recuperar la montaña mediante colocación de trabajadores, construcción y gestión de recursos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/429863"
+ },
+ {
+  "nombre": "Creature Comforts",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 2.35,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Planeá el invierno de una familia de animales colocando dados y reuniendo recursos para su hogar.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/304051"
+ },
+ {
+  "nombre": "Cross Clues",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 1.09,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cooperativo"
+  ],
+  "descripcion": "Cooperá para relacionar pistas de palabras y coordenadas en una cuadrícula sin hablar demasiado.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/300753"
+ },
+ {
+  "nombre": "Daitoshi",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.97,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Expandí una ciudad industrial impulsada por vapor y gestioná una fábrica en crecimiento.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/402677"
+ },
+ {
+  "nombre": "DANY",
+  "jugadores": [
+   3,
+   8
+  ],
+  "peso": 1.21,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Jugá cartas para construir una historia y tratar de descubrir cuál de las personas es DANY.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/265381"
+ },
+ {
+  "nombre": "Darwin's Journey",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.91,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Acompañá a Darwin en su viaje, explorá lugares y desarrollá conocimientos mediante colocación de trabajadores.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/322289"
+ },
+ {
+  "nombre": "Deep Sea Adventure",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 1.19,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Explorá el fondo del mar por tesoros, pero decidí cuándo regresar antes de que se agote el oxígeno.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/169654"
+ },
+ {
+  "nombre": "Desafío Vocablos",
+  "jugadores": [
+   1,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Resolvé desafíos de vocabulario y asociaciones para encontrar palabras que encajen con cada consigna.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341783"
+ },
+ {
+  "nombre": "Día de Playa",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.33,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo",
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Disfrutá una propuesta familiar ambientada en la playa, con decisiones sencillas y objetivos compartidos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/369301"
+ },
+ {
+  "nombre": "Días de Radio",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.38,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cooperativo",
+   "Narrativo"
+  ],
+  "descripcion": "Creá un programa de radio y narrá historias combinando personajes, sucesos y recursos sonoros.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/139042"
+ },
+ {
+  "nombre": "Dioses!",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 1.15,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Reuní dioses y combiná sus poderes en una competencia de cartas ambientada en la mitología.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/402206"
+ },
+ {
+  "nombre": "Dixit",
+  "jugadores": [
+   3,
+   8
+  ],
+  "peso": 1.19,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Contá historias a partir de ilustraciones y tratá de dar una pista que algunas personas, pero no todas, comprendan.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/39856"
+ },
+ {
+  "nombre": "Dixit: Journey",
+  "jugadores": [
+   3,
+   6
+  ],
+  "peso": 1.26,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Sumá nuevas cartas ilustradas para crear pistas y relatos en el universo de Dixit.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/121288"
+ },
+ {
+  "nombre": "Dixit: Odyssey",
+  "jugadores": [
+   3,
+   12
+  ],
+  "peso": 1.16,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Una edición de Dixit con más cartas y opciones para jugar en grupos numerosos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/92828"
+ },
+ {
+  "nombre": "dnup",
+  "jugadores": [
+   2,
+   5
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Vaciá tu mano bajando tríos o escaleras con cartas de doble número. Del creador de SCOUT.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/432456"
+ },
+ {
+  "nombre": "Doblete",
+  "jugadores": [
+   2,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Encontrá rápidamente símbolos coincidentes entre cartas en un juego de observación y velocidad.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341826"
+ },
+ {
+  "nombre": "Duel for Cardia",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.77,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Elegí cartas en secreto para disputar duelos y conquistar regiones en un mundo de fantasía.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/447243"
+ },
+ {
+  "nombre": "Earthborne Rangers",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.49,
+  "dureza": "P",
+  "tipos": [
+   "Cooperativo",
+   "Narrativo"
+  ],
+  "descripcion": "Explorá un mundo de fantasía en una campaña narrativa de cartas y aventuras cooperativas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/342900"
+ },
+ {
+  "nombre": "Efemérides Secretas",
+  "jugadores": [
+   1,
+   6
+  ],
+  "peso": 1,
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Relacioná acontecimientos históricos y fechas para resolver desafíos de memoria y deducción.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/372203"
+ },
+ {
+  "nombre": "Eila and Something Shiny",
+  "jugadores": [
+   1,
+   1
+  ],
+  "peso": 2.02,
+  "dureza": "M",
+  "tipos": [
+   "Narrativo"
+  ],
+  "descripcion": "Acompañá a Eila en una aventura narrativa en solitario, tomando decisiones y descubriendo una historia.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/293207"
+ },
+ {
+  "nombre": "El Banquete de Odín",
+  "nombreBGG": "A Feast for Odin",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.87,
+  "dureza": "P",
+  "tipos": [
+   "Euro",
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Gestioná una comunidad vikinga con colocación de trabajadores, recolección de recursos y rompecabezas de losetas.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/177736"
+ },
+ {
+  "nombre": "El Camarero",
+  "jugadores": [
+   2,
+   10
+  ],
+  "peso": 1.27,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Movete con rapidez y serví pedidos mientras evitás los errores en una caótica jornada de restaurante.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/273657"
+ },
+ {
+  "nombre": "Equipazos",
+  "nombreBGG": "Task Team",
+  "jugadores": [
+   3,
+   18
+  ],
+  "peso": 1,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo",
+   "Party"
+  ],
+  "descripcion": "Coordiná tareas y comunicación en equipo para completar objetivos dentro de un tiempo limitado.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/393190"
+ },
+ {
+  "nombre": "España 1936",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 2.82,
+  "dureza": "M",
+  "tipos": [
+   "Wargame"
+  ],
+  "descripcion": "Recreá la Guerra Civil Española en un wargame estratégico de campañas y control territorial.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/31291"
+ },
+ {
+  "nombre": "Ethnos",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 2.11,
+  "dureza": "M",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Reclutá tribus, expandí tu influencia y controlá regiones en una competencia de mayorías.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/206718"
+ },
+ {
+  "nombre": "Everdell Duo",
+  "jugadores": [
+   1,
+   2
+  ],
+  "peso": 2.72,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Construí un valle de criaturas y edificios en una versión de Everdell diseñada para dos personas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/425005"
+ },
+ {
+  "nombre": "Everdell: Collector's Edition",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.85,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Una edición de Everdell con componentes mejorados para construir una ciudad de criaturas del bosque.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/319422"
+ },
+ {
+  "nombre": "Evergreen",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.13,
+  "dureza": "M",
+  "tipos": [
+   "Euro",
+   "Draft"
+  ],
+  "descripcion": "Plantá árboles y desarrollá ecosistemas para que la vida florezca en todo el planeta.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/363307"
+ },
+ {
+  "nombre": "Exploding kittens",
+  "jugadores": [
+   2,
+   5
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cartas y filler"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Faraway",
+  "jugadores": [
+   2,
+   6
+  ],
+  "peso": 1.95,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Jugá cartas en distintas eras y planificá el orden inverso en que puntuarán tus decisiones.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/385761"
+ },
+ {
+  "nombre": "Fromage",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.37,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Gestioná una granja lechera francesa y producí quesos mediante colocación de trabajadores y planificación.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/384213"
+ },
+ {
+  "nombre": "Fruit Fight",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.02,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Gaudí",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.84,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Descubre la vida y la mente del genio detrás de la revolución modernista.",
+  "edades": [
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Gloomhaven: Jaws of the Lion",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.64,
+  "dureza": "P",
+  "tipos": [
+   "Temático (ameritrash)",
+   "Cooperativo"
+  ],
+  "descripcion": "Iniciá una campaña cooperativa de fantasía con escenarios, combate táctico y progreso de personajes.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/291457"
+ },
+ {
+  "nombre": "Grab the Mic",
+  "jugadores": [
+   2,
+   10
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Dá vuelta una palabra, agarrá el micrófono de espuma y cantá una canción que la contenga.",
+  "edades": []
+ },
+ {
+  "nombre": "Grand Austria Hotel",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 3.19,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Administrá un hotel vienés con dados, atendé huéspedes y serví platos para sumar prestigio.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/182874"
+ },
+ {
+  "nombre": "Great Western Trail: Argentina",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.92,
+  "dureza": "P",
+  "tipos": [
+   "Euro",
+   "Construcción de mazos"
+  ],
+  "descripcion": "Conducí ganado por las pampas, mejorá tu estancia y llevá tus vacas hasta Buenos Aires.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/364011"
+ },
+ {
+  "nombre": "Guerra del anillo: El juego de cartas",
+  "nombreBGG": "War of the Ring: The Card Game",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.98,
+  "dureza": "M",
+  "tipos": [
+   "Temático (ameritrash)",
+   "Cartas y filler"
+  ],
+  "descripcion": "Cooperá en una aventura de bazas para completar misiones ambientadas en el universo de Tolkien.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/362944"
+ },
+ {
+  "nombre": "Guerra del anillo: Segunda edición",
+  "nombreBGG": "War of the Ring",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 4.23,
+  "dureza": "P",
+  "tipos": [
+   "Temático (ameritrash)",
+   "Wargame"
+  ],
+  "descripcion": "Dirigí a la Comunidad o a Sauron en una guerra estratégica por el destino de la Tierra Media.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/115746"
+ },
+ {
+  "nombre": "Hanabi",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.69,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "descripcion": "Cooperá para lanzar fuegos artificiales, dando pistas sin poder mirar las cartas que tenés.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/98778"
+ },
+ {
+  "nombre": "Happy Salmon",
+  "jugadores": [
+   3,
+   8
+  ],
+  "peso": 1.06,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Imitá gestos y sonidos a toda velocidad para encontrar parejas y cambiar de cartas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/194626"
+ },
+ {
+  "nombre": "Harmonies",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.01,
+  "dureza": "M",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Creá paisajes con losetas y atraé animales que puntúan según la armonía del entorno.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/414317"
+ },
+ {
+  "nombre": "Heat: Pedal to the Metal",
+  "jugadores": [
+   1,
+   6
+  ],
+  "peso": 2.2,
+  "dureza": "M",
+  "tipos": [
+   "Carreras",
+   "Construcción de mazos"
+  ],
+  "descripcion": "Corré una carrera de autos gestionando velocidad, curvas, desgaste y mejoras del vehículo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/366013"
+ },
+ {
+  "nombre": "Hegemony: Lead Your Class to Victory",
+  "nombreBGG": "Hegemony",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 4.26,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Representá una clase social y competí por transformar la economía y la política de un país.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/321608"
+ },
+ {
+  "nombre": "Hellápagos",
+  "jugadores": [
+   3,
+   12
+  ],
+  "peso": 1.34,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Los jugadores deben sobrevivir en una isla desierta y construir una balsa para escapar antes de que ocurra una catástrofe.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Hexabee",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Conectá números, cerrá hexágonos e impresiona a la reina.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Honey Buzz",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.74,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Expandí un panal, recolectá néctar y producí miel colocando losetas y activando combinaciones.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/284742"
+ },
+ {
+  "nombre": "Imperium: Classics",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.63,
+  "dureza": "P",
+  "tipos": [
+   "Construcción de mazos"
+  ],
+  "descripcion": "Construí una civilización mediante cartas, tecnologías y conflictos en un juego de mazos históricos.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/318184"
+ },
+ {
+  "nombre": "Incómodos Invitados 2",
+  "nombreBGG": "Awkward Guests 2: The Berwick Cases",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 2.33,
+  "dureza": "M",
+  "tipos": [
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Investigá un asesinato mediante pistas, testimonios y deducción en un caso de misterio competitivo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/378477"
+ },
+ {
+  "nombre": "Inferno",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.62,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Descendé por los círculos del Infierno de Dante para cumplir objetivos y ganar influencia.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/393165"
+ },
+ {
+  "nombre": "Infiltradores",
+  "nombreBGG": "Infiltraitors",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 2.3,
+  "dureza": "M",
+  "tipos": [
+   "Cooperativo",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Agentes que cooperan para identificar y eliminar a los traidores infiltrados dando pistas con sus cartas, a lo largo de 20 misiones.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/353945"
+ },
+ {
+  "nombre": "Inis",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.95,
+  "dureza": "M",
+  "tipos": [
+   "Temático (ameritrash)",
+   "Draft"
+  ],
+  "descripcion": "Liderá un clan celta, reuní santuarios y competí por dominar regiones de Irlanda.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/155821"
+ },
+ {
+  "nombre": "Insider",
+  "jugadores": [
+   4,
+   8
+  ],
+  "peso": 1.11,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Descubrí quién conoce la palabra secreta mientras una persona infiltrada intenta pasar inadvertida.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/206051"
+ },
+ {
+  "nombre": "Invención de Haikus",
+  "jugadores": [
+   1,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Combiná palabras y versos para crear haikus a partir de consignas literarias.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341784"
+ },
+ {
+  "nombre": "It's a Wonderful Kingdom",
+  "jugadores": [
+   1,
+   2
+  ],
+  "peso": 2.61,
+  "dureza": "M",
+  "tipos": [
+   "Draft"
+  ],
+  "descripcion": "Construí un motor de cartas y optimizá recursos en un duelo de civilizaciones para dos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/327711"
+ },
+ {
+  "nombre": "Jaipur",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 1.46,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Intercambiá mercancías en el mercado y vendé conjuntos de productos para ganar más puntos que tu rival.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/54043"
+ },
+ {
+  "nombre": "Jekyll vs. Hyde",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 1.85,
+  "dureza": "L",
+  "tipos": [
+   "Bazas"
+  ],
+  "descripcion": "Jugá bazas como Jekyll o Hyde, intentando equilibrar la lucha entre dos identidades.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/297129"
+ },
+ {
+  "nombre": "JinxO",
+  "jugadores": [
+   3,
+   7
+  ],
+  "peso": 1.05,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Respondé consignas y encontrá coincidencias en un juego social de rapidez y asociaciones.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/400495"
+ },
+ {
+  "nombre": "Journey to the Center of the Earth",
+  "jugadores": [
+   1,
+   50
+  ],
+  "peso": 1.8,
+  "dureza": "L",
+  "tipos": [
+   "Roll & write"
+  ],
+  "descripcion": "Emprendé una aventura de exploración inspirada en el clásico viaje al centro de la Tierra.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/324246"
+ },
+ {
+  "nombre": "Jungo",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.13,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cartas y filler"
+  ],
+  "descripcion": "Deshacete de cartas formando combinaciones de valores cada vez más altas en una competencia rápida.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/424816"
+ },
+ {
+  "nombre": "Just One",
+  "jugadores": [
+   3,
+   7
+  ],
+  "peso": 1.03,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cooperativo",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Dá una pista de una sola palabra para que el grupo adivine la respuesta, sin repetir las de otras personas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/254640"
+ },
+ {
+  "nombre": "Karvi",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 3.39,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Navegá y saqueá como un jarl vikingo, administrando acciones y recursos en un tablero de rondel.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/399806"
+ },
+ {
+  "nombre": "Kienparaké",
+  "jugadores": [
+   3,
+   8
+  ],
+  "peso": 1.2,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Compartí palabras e ideas en una experiencia social de cartas inspirada en la cultura guaraní.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/403128"
+ },
+ {
+  "nombre": "KINMO",
+  "jugadores": [
+   2,
+   10
+  ],
+  "peso": 1.13,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cartas y filler"
+  ],
+  "descripcion": "Resolvé desafíos de observación y asociación con cartas en una partida rápida y accesible.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/179661"
+ },
+ {
+  "nombre": "Knarr",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.92,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Reuní vikingos, ampliá tu tripulación y emprendé expediciones para conseguir gloria.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/379629"
+ },
+ {
+  "nombre": "Kronologic: Paris 1920",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.05,
+  "dureza": "M",
+  "tipos": [
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Resuelve un caso de deducción temporal, cruzando pistas sobre sospechosos, lugares y momentos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/402111"
+ },
+ {
+  "nombre": "La Cuenta",
+  "jugadores": [
+   3,
+   8
+  ],
+  "peso": 1.15,
+  "dureza": "L",
+  "tipos": [
+   "Bazas",
+   "Party"
+  ],
+  "descripcion": "Calculá, intercambiá y resolvé desafíos numéricos en una competencia de agilidad mental.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/437581"
+ },
+ {
+  "nombre": "La Katana del Shogun",
+  "nombreBGG": "Shogun no Katana",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.75,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Forjá katanas para el shogun, gestioná recursos y cumplí encargos en el Japón feudal.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/319807"
+ },
+ {
+  "nombre": "Lands of Galzyr",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.7,
+  "dureza": "L",
+  "tipos": [
+   "Narrativo"
+  ],
+  "descripcion": "Explorá un mundo fantástico, seguí historias y tomá decisiones en una aventura narrativa de campaña.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/281474"
+ },
+ {
+  "nombre": "Lata",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.25,
+  "dureza": "M",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Gestioná una producción de latas y optimizá la cadena de acciones para obtener recursos y puntos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/374201"
+ },
+ {
+  "nombre": "Leyes y Lobbies",
+  "jugadores": [
+   3,
+   12
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "¿Podrás convencer a tus rivales para que voten a favor de tus leyes?",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Listas las Listas",
+  "jugadores": [
+   1,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura",
+   "Party"
+  ],
+  "descripcion": "Armá listas a partir de consignas y encontrá respuestas originales en una dinámica grupal.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/304676"
+ },
+ {
+  "nombre": "Lockup: A Roll Player Tale",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 2.45,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Administrá guardias en una prisión fantástica, reuní recursos y conseguí los mejores espacios.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/240855"
+ },
+ {
+  "nombre": "Looot",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.07,
+  "dureza": "M",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Colocá vikingos en una isla, reuní recursos y construí edificios para completar objetivos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/410991"
+ },
+ {
+  "nombre": "Lost Cities",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 1.48,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Emprendé expediciones con cartas de colores y decidí cuándo arriesgarte a seguir avanzando.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/50"
+ },
+ {
+  "nombre": "Lost Ruins of Arnak",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.93,
+  "dureza": "M",
+  "tipos": [
+   "Euro",
+   "Construcción de mazos"
+  ],
+  "descripcion": "Explorá un templo, reuní artefactos y construí un mazo para descubrir las ruinas de Arnak.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/312484"
+ },
+ {
+  "nombre": "Love Letter",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.18,
+  "dureza": "L",
+  "tipos": [
+   "Deducción y roles ocultos",
+   "Cartas y filler"
+  ],
+  "descripcion": "Deducí qué personaje tiene la otra persona y protegé tu carta secreta en un duelo de intriga.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/129622"
+ },
+ {
+  "nombre": "Magic Maze",
+  "jugadores": [
+   1,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Magical Athlete",
+  "jugadores": [
+   2,
+   5
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Carreras",
+   "Party"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Manchas",
+  "nombreBGG": "Spots",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.29,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "descripcion": "Tirá dados con perros y decidí cuándo plantarte para completar las combinaciones de tu tarjeta.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/372559"
+ },
+ {
+  "nombre": "MATCH!",
+  "jugadores": [
+   1,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Competí en desafíos breves de observación y asociación usando cartas de imágenes.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/188401"
+ },
+ {
+  "nombre": "Mind MGMT: The Psychic Espionage “Game”",
+  "nombreBGG": "Mind MGMT",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 2.9,
+  "dureza": "M",
+  "tipos": [
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Una persona oculta se mueve en secreto mientras la otra coordina un equipo de investigación psíquica.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/284653"
+ },
+ {
+  "nombre": "Moirai",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.5,
+  "dureza": "L",
+  "tipos": [
+   "Construcción de mazos",
+   "Cartas y filler"
+  ],
+  "descripcion": "Jugá bazas con información compartida y sincronizá tus decisiones con el grupo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/429446"
+ },
+ {
+  "nombre": "Mortum: Medieval Detective",
+  "jugadores": [
+   1,
+   6
+  ],
+  "peso": 2.16,
+  "dureza": "M",
+  "tipos": [
+   "Deducción y roles ocultos",
+   "Cooperativo"
+  ],
+  "descripcion": "Investigá crímenes medievales reuniendo pruebas y tomando decisiones en una aventura de deducción.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/296063"
+ },
+ {
+  "nombre": "Mürkantun",
+  "jugadores": [
+   1,
+   10
+  ],
+  "dureza": null,
+  "tipos": [],
+  "descripcion": "Juego de estrategia inspirado en la cultura y el tejido mbyá guaraní, con decisiones de planificación y colección.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/349159"
+ },
+ {
+  "nombre": "Myriorama: La Biblioteca Infinita",
+  "jugadores": [
+   1,
+   8
+  ],
+  "dureza": null,
+  "tipos": [],
+  "descripcion": "Combiná cartas panorámicas para crear historias que cambian con cada partida.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341827"
+ },
+ {
+  "nombre": "Mystery Rummy: Jack the Ripper",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.74,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Investigá los crímenes de Jack el Destripador mediante bazas y deducción con cartas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/106"
+ },
+ {
+  "nombre": "Obsession",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.12,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Administrá una mansión victoriana, recibí invitados y construí una reputación social mediante cartas y dados.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/231733"
+ },
+ {
+  "nombre": "Océanos de papel",
+  "nombreBGG": "Sea Salt & Paper",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.5,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Coleccioná cartas de origami, activá combinaciones y decidí cuándo cerrar la ronda.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/367220"
+ },
+ {
+  "nombre": "Odín",
+  "jugadores": [
+   2,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "One Round?",
+  "jugadores": [
+   2,
+   12
+  ],
+  "peso": 1.13,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Una persona da pistas en una ronda y el equipo intenta encontrar la respuesta antes de que se acabe el tiempo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/436046"
+ },
+ {
+  "nombre": "Palabrerío",
+  "jugadores": [
+   2,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Jugá con palabras, asociaciones y definiciones en una dinámica de conversación y creatividad.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341816"
+ },
+ {
+  "nombre": "Parks",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 2.13,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Recorré parques nacionales, reuní recuerdos y planificá excursiones a lo largo de las estaciones.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/266524"
+ },
+ {
+  "nombre": "Patchwork",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 1.6,
+  "dureza": "L",
+  "tipos": [
+   "Abstracto",
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Elegí parches, botones y tiempo para completar una colcha en un rompecabezas para dos personas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/163412"
+ },
+ {
+  "nombre": "Pepinillo",
+  "jugadores": [
+   2,
+   30
+  ],
+  "peso": 1,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Armen entre todos una cadena de sílabas sin parar; quien se equivoca suma pepinillos y gana quien termine con menos. Ocho modos de juego.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/344629"
+ },
+ {
+  "nombre": "Pessoa",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.64,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Recorré Lisboa siguiendo la vida y obra de Fernando Pessoa mediante cartas y fragmentos poéticos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/309728"
+ },
+ {
+  "nombre": "Ping Pong Literario",
+  "jugadores": [
+   1,
+   12
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Respondé consignas literarias y relacioná palabras, autores y textos en formato de ping pong.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341883"
+ },
+ {
+  "nombre": "Ping Pong Literario 2",
+  "jugadores": [
+   1,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Una segunda colección de desafíos de literatura, palabras y asociaciones para jugar en equipo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341884"
+ },
+ {
+  "nombre": "Pintó",
+  "jugadores": [
+   4,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "El juego de dibujar mal: ganás un punto por cada persona que NO adivina tu dibujo, siempre que al menos una acierte. Finalista Llevalo a la Mesa 2024.",
+  "edades": []
+ },
+ {
+  "nombre": "Pistas cruzadas",
+  "nombreBGG": "Cross Clues",
+  "jugadores": [
+   2,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Cooperativo"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Poesía a la Carta: Gustavo Roldán",
+  "jugadores": [
+   1,
+   10
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Combiná cartas y consignas para acercarte a la poesía de Gustavo Roldán.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341819"
+ },
+ {
+  "nombre": "Poesía a la Carta: Laura Devetach",
+  "jugadores": [
+   1,
+   10
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Explorá versos e imágenes inspirados en la obra de Laura Devetach.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341821"
+ },
+ {
+  "nombre": "Poesía a la Carta: María Teresa Andruetto",
+  "jugadores": [
+   1,
+   10
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Jugá con poemas, palabras e ideas vinculadas a María Teresa Andruetto.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341818"
+ },
+ {
+  "nombre": "Posdata",
+  "jugadores": [
+   1,
+   8
+  ],
+  "dureza": null,
+  "tipos": [],
+  "descripcion": "Dejá pistas y reconstruí mensajes en una propuesta de comunicación y deducción.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/363176"
+ },
+ {
+  "nombre": "Pradera",
+  "nombreBGG": "Meadow",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.25,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Reuní cartas de paisajes, animales y objetos para construir una colección y puntuar en orden.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/314491"
+ },
+ {
+  "nombre": "Que Ves Junior",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": null,
+  "tipos": [],
+  "descripcion": "Observá imágenes y descubrí relaciones visuales en un juego pensado para jugar en familia.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/329767"
+ },
+ {
+  "nombre": "Quest",
+  "jugadores": [
+   4,
+   10
+  ],
+  "peso": 1.86,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Reuní lealtades en una mesa de resistencia y deducción, sin saber siempre quién está de tu lado.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/316287"
+ },
+ {
+  "nombre": "Raiders of Scythia",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.77,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Liderá un clan escita, reuní guerreros y saqueá territorios mediante colocación de trabajadores.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/301880"
+ },
+ {
+  "nombre": "Rebirth",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.98,
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Reconstruir tierras antiguas en un futuro exuberante y lleno de esperanza.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Red7",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Republia Cartas",
+  "jugadores": [
+   4,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Palabras y literatura"
+  ],
+  "descripcion": "Inventá un discurso político usando las palabras marcadas de tu carta sin que el resto descubra cuáles son. La rosca política hecha juego.",
+  "edades": []
+ },
+ {
+  "nombre": "Revive",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.47,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Despertá un mundo tras una larga hibernación, desarrollá tu motor y reconstruí la civilización.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/332772"
+ },
+ {
+  "nombre": "River of Gold",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.48,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Comerciá a lo largo del río, construí puestos y conectá ciudades para obtener beneficios.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/399941"
+ },
+ {
+  "nombre": "Saboteur",
+  "jugadores": [
+   3,
+   10
+  ],
+  "peso": 1.31,
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Trabajá en una mina como enano y descubrí quién intenta sabotear el túnel en secreto.",
+  "edades": [
+   "adolescentes",
+   "adultos",
+   "preadolescentes"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/9220"
+ },
+ {
+  "nombre": "Sagrada",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.92,
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Crea las mejores vidrieras colocando cuidadosamente dados translúcidos de colores.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ]
+ },
+ {
+  "nombre": "Samoa",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.46,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Elegí máscaras y cartas para anticipar las decisiones del resto y ganar la mayor cantidad de puntos.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/313723"
+ },
+ {
+  "nombre": "Sand",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.31,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Guiá una caravana por el desierto y ayudá a los animales a encontrar agua y alimento.",
+  "edades": [
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/402669"
+ },
+ {
+  "nombre": "Scholars of the South Tigris",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 4.13,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Reclutá escribas, estudiá textos y desarrollá conocimientos en una aventura de gestión y dados.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/367041"
+ },
+ {
+  "nombre": "SCOUT",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.4,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Jugá cartas de la mano en orden y tratá de superar la última carta de la mesa en cada turno.",
+  "edades": [
+   "adolescentes",
+   "adultos"
+  ],
+  "bgg": "https://boardgamegeek.com/boardgame/291453"
+ },
+ {
+  "nombre": "Seas of Strife",
+  "jugadores": [
+   3,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Bazas"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Shugendo",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.6,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Explorá el Japón feudal y construí un templo mediante gestión de recursos y decisiones tácticas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/458150"
+ },
+ {
+  "nombre": "Sky Team",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 2.04,
+  "dureza": "M",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "descripcion": "Cooperá como piloto y copiloto para aterrizar un avión, coordinando palancas y controles.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/373106"
+ },
+ {
+  "nombre": "Sound Box",
+  "jugadores": [
+   4,
+   7
+  ],
+  "peso": 1.2,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Imitá sonidos y descubrí cuál corresponde a cada carta en un juego de escucha y creatividad.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/302876"
+ },
+ {
+  "nombre": "Spirit Island",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 4.08,
+  "dureza": "P",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "descripcion": "Defendé una isla de invasores usando poderes asimétricos y combinando habilidades de espíritus.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/162886"
+ },
+ {
+  "nombre": "Splendor",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.77,
+  "dureza": "L",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Reuní gemas y desarrollá una economía de cartas para atraer nobles y sumar prestigio.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/148228"
+ },
+ {
+  "nombre": "Splendor Duel",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 2.05,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Competí por gemas, cartas y objetivos en una versión de Splendor diseñada para dos personas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/364073"
+ },
+ {
+  "nombre": "Startups",
+  "jugadores": [
+   3,
+   7
+  ],
+  "peso": 1.58,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Invertí en compañías emergentes y administra una mano de cartas con información cambiante.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/223770"
+ },
+ {
+  "nombre": "Stella: Dixit Universe",
+  "jugadores": [
+   3,
+   6
+  ],
+  "peso": 1.17,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Interpretá imágenes de Dixit, elegí una palabra y compará las asociaciones del grupo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/329845"
+ },
+ {
+  "nombre": "Survive The Island",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.47,
+  "dureza": "L",
+  "tipos": [
+   "Temático (ameritrash)"
+  ],
+  "descripcion": "Escapá de una isla que se hunde mientras esquivás peligros y tratás de salvar a tu equipo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/425428"
+ },
+ {
+  "nombre": "Sushi Go Party!",
+  "jugadores": [
+   2,
+   8
+  ],
+  "peso": 1.33,
+  "dureza": "L",
+  "tipos": [
+   "Draft",
+   "Party"
+  ],
+  "descripcion": "Elegí platos para un menú compartido y armá una combinación de sushi que puntúe al final.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/192291"
+ },
+ {
+  "nombre": "Take Time",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.76,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "descripcion": "Cooperá para colocar cartas en un reloj y completar una secuencia sin hablar libremente.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/440540"
+ },
+ {
+  "nombre": "Terraforming Mars",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 3.27,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Jugá cartas para transformar Marte, instalar ciudades y elevar parámetros de habitabilidad.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/167791"
+ },
+ {
+  "nombre": "The Castles of Burgundy",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.91,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Lanzá dados para tomar losetas, construir fincas y completar regiones en Borgoña.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/271320"
+ },
+ {
+  "nombre": "The Crew: Mission Deep Sea",
+  "jugadores": [
+   3,
+   5
+  ],
+  "peso": 2.06,
+  "dureza": "M",
+  "tipos": [
+   "Bazas",
+   "Cooperativo"
+  ],
+  "descripcion": "Cooperá en una campaña de bazas para resolver misiones submarinas sin hablar de tus cartas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/324856"
+ },
+ {
+  "nombre": "The Gang",
+  "jugadores": [
+   3,
+   6
+  ],
+  "peso": 1.57,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "descripcion": "Jugá una mano de póker cooperativo e intentá ordenar las cartas del grupo sin revelar sus valores.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/411567"
+ },
+ {
+  "nombre": "The King Is Dead: Second Edition",
+  "nombreBGG": "The King Is Dead",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.16,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Competí por la influencia en Gran Bretaña, apoyando facciones y decidiendo quién gobernará.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/319966"
+ },
+ {
+  "nombre": "The Lady and the Tiger",
+  "jugadores": [
+   1,
+   6
+  ],
+  "peso": 1.65,
+  "dureza": "L",
+  "tipos": [
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Elegí pequeños juegos de cartas para resolver desafíos de lógica, estrategia y deducción.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/222643"
+ },
+ {
+  "nombre": "The Lord of the Rings: Duel for Middle-earth",
+  "nombreBGG": "LOTR: Duel for Middle-earth",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 2.07,
+  "dureza": "M",
+  "tipos": [
+   "Draft"
+  ],
+  "descripcion": "Duelo estratégico para dos personas que recrea la lucha por la Tierra Media con cartas y objetivos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/421006"
+ },
+ {
+  "nombre": "The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game",
+  "nombreBGG": "LOTR: Fellowship – Trick-Taking Game",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.91,
+  "dureza": "L",
+  "tipos": [
+   "Bazas",
+   "Cooperativo"
+  ],
+  "descripcion": "Cooperá mediante bazas para revivir escenas y personajes de La Comunidad del Anillo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/429293"
+ },
+ {
+  "nombre": "The Mind",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 1.07,
+  "dureza": "L",
+  "tipos": [
+   "Cooperativo"
+  ],
+  "descripcion": "Jugá cartas numeradas en silencio y tratá de colocarlas en orden junto con el resto del equipo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/244992"
+ },
+ {
+  "nombre": "Three Sisters",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 2.63,
+  "dureza": "M",
+  "tipos": [
+   "Roll & write"
+  ],
+  "descripcion": "Cultivá tres hermanas del jardín, eligiendo dados y anotando resultados en una hoja de juego.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/291845"
+ },
+ {
+  "nombre": "Through the Ages: A New Story of Civilization",
+  "nombreBGG": "Through the Ages",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 4.44,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Desarrollá una civilización a lo largo de la historia mediante cartas, tecnologías y gestión de recursos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/182028"
+ },
+ {
+  "nombre": "Tichu",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.08,
+  "dureza": "P",
+  "tipos": [
+   "Bazas"
+  ],
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/371942"
+ },
+ {
+  "nombre": "Todo Sobre Mí",
+  "jugadores": [
+   2,
+   6
+  ],
+  "dureza": null,
+  "tipos": [],
+  "descripcion": "Compartí respuestas personales y conocé mejor al grupo a partir de preguntas sobre cada participante.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/365141"
+ },
+ {
+  "nombre": "Toma 6",
+  "nombreBGG": "Take 5",
+  "jugadores": [
+   2,
+   10
+  ],
+  "peso": 1.19,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler",
+   "Party"
+  ],
+  "descripcion": "Jugá cartas numéricas en filas y evitá llevarte las cartas que suman puntos negativos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/432"
+ },
+ {
+  "nombre": "Transgalactica",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 3.63,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Expandí una civilización galáctica mediante rondel, trabajadores y competencia por nuevas tecnologías.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/429860"
+ },
+ {
+  "nombre": "Trekking Through History",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 1.76,
+  "dureza": "L",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Viajá por la historia, visitá acontecimientos y ordená tus recuerdos en una carrera temporal.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/353288"
+ },
+ {
+  "nombre": "Trickerion: Legends of Illusion",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 4.27,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Prepará espectáculos de magia, entrená artistas y administrá un teatro en una competencia estratégica.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/163068"
+ },
+ {
+  "nombre": "Trio",
+  "jugadores": [
+   3,
+   6
+  ],
+  "peso": 1.07,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler",
+   "Deducción y roles ocultos"
+  ],
+  "descripcion": "Memorizá cartas y encontrá tríos de números iguales en una carrera de observación.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/352515"
+ },
+ {
+  "nombre": "Twilight Struggle",
+  "jugadores": [
+   2,
+   2
+  ],
+  "peso": 3.62,
+  "dureza": "P",
+  "tipos": [
+   "Wargame"
+  ],
+  "descripcion": "Dirigí a Estados Unidos o la Unión Soviética en una disputa estratégica por la influencia mundial.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/12333"
+ },
+ {
+  "nombre": "Versos Desencontrados: Alfonsina Storni",
+  "jugadores": [
+   1,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Combiná palabras y versos para reconstruir poemas inspirados en Alfonsina Storni.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/341782"
+ },
+ {
+  "nombre": "Village Green",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 1.97,
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Diseñá un jardín con cartas de plantas y flores, siguiendo reglas de colocación y puntuación.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/300583"
+ },
+ {
+  "nombre": "Viticulture Essential Edition",
+  "jugadores": [
+   1,
+   6
+  ],
+  "peso": 2.9,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Plantá viñedos, cosechá uvas y producí vino mediante colocación de trabajadores.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/183394"
+ },
+ {
+  "nombre": "Vocablos",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Palabras y literatura"
+  ],
+  "descripcion": "Resolvé desafíos de vocabulario y asociaciones a partir de palabras y consignas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/278140"
+ },
+ {
+  "nombre": "Wavelength",
+  "jugadores": [
+   2,
+   12
+  ],
+  "peso": 1.1,
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Dá pistas para que tu equipo ajuste un dial entre dos conceptos y coincida con tu posición secreta.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/262543"
+ },
+ {
+  "nombre": "Wayfarers of the South Tigris",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.8,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Explorá el sur de Tigris, cartografiá tierras y desarrollá conocimientos en un juego de estrategia.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/350316"
+ },
+ {
+  "nombre": "We Are Coming, Nineveh",
+  "jugadores": [
+   1,
+   4
+  ],
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "edades": []
+ },
+ {
+  "nombre": "Welcome to the Moon",
+  "jugadores": [
+   1,
+   6
+  ],
+  "peso": 2.46,
+  "dureza": "M",
+  "tipos": [
+   "Roll & write"
+  ],
+  "descripcion": "Completá hojas de exploración espacial al combinar cartas y números en una campaña de roll-and-write.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/339789"
+ },
+ {
+  "nombre": "White Castle",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.08,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Convertirse en el clan más influyente del bastión de Himeji en Japón.",
+  "edades": []
+ },
+ {
+  "nombre": "White Castle: Duel",
+  "nombreBGG": "The White Castle",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.5,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Enfréntate a un clan rival en esta versión exclusiva para dos jugadores de The White Castle.",
+  "edades": []
+ },
+ {
+  "nombre": "Wildlands",
+  "jugadores": [
+   2,
+   4
+  ],
+  "peso": 2.25,
+  "dureza": "M",
+  "tipos": [
+   "Temático (ameritrash)"
+  ],
+  "descripcion": "Controlá una banda de combatientes y disputá territorios en un juego táctico de escaramuzas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/244654"
+ },
+ {
+  "nombre": "Windmill Valley",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.11,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Cultivá tulipanes, administrá un molino y desarrollá tu granja mediante colocación de trabajadores.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/403441"
+ },
+ {
+  "nombre": "Wondrous Creatures",
+  "jugadores": [
+   1,
+   4
+  ],
+  "peso": 3.02,
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Construí hábitats y atraé criaturas para crear un ecosistema con cartas y objetivos.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/400366"
+ },
+ {
+  "nombre": "Wyrmspan",
+  "jugadores": [
+   1,
+   5
+  ],
+  "peso": 2.83,
+  "dureza": "M",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Criá dragones, construí cavernas y desarrollá un motor de cartas en el universo de Wingspan.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/410201"
+ },
+ {
+  "nombre": "Yokai Pagoda",
+  "jugadores": [
+   2,
+   5
+  ],
+  "peso": 1.5,
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Reuní yokai y gestioná cartas para formar conjuntos en una competencia de bazas y colección.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/394127"
+ },
+ {
+  "nombre": "Zondance",
+  "jugadores": [
+   2,
+   null
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Bienvenidos a la academia Zondance: aprendé y encadená los pasos de baile de las cartas. De MendoZen y Pegó el Zonda.",
+  "edades": []
+ }
+]
