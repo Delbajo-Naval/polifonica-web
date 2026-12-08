@@ -8,6 +8,8 @@ type Juego = {
   nombre: string;
   nombreBGG?: string;
   jugadores: [number, number | null] | null;
+  recomendado?: number[];
+  ideal?: number[];
   peso?: number;
   dureza: "L" | "M" | "P" | null;
   tipos: string[];
@@ -49,20 +51,37 @@ const EDADES: Record<string, string> = {
   adultos: "Jóvenes y adultos",
 };
 
-const max = (j: Juego) => (j.jugadores ? j.jugadores[1] ?? 99 : 0);
-const min = (j: Juego) => (j.jugadores ? j.jugadores[0] : 0);
+// Para filtrar usamos lo que la comunidad de BGG vota como "Best" o "Recommended".
+// Solo si un juego no tiene votación (juegos nacionales, muy nuevos) usamos lo que dice la caja.
+const sirvePara = (j: Juego, a: number, b: number) => {
+  if (j.recomendado && j.recomendado.length) return j.recomendado.some((n) => n >= a && n <= b);
+  if (!j.jugadores) return false;
+  const [mn, mx] = j.jugadores;
+  return mn <= b && (mx ?? 99) >= a;
+};
 
 const RANGOS: { id: string; label: string; test: (j: Juego) => boolean }[] = [
-  { id: "1", label: "Solitario", test: (j) => min(j) === 1 },
-  { id: "2", label: "2 jugadores", test: (j) => min(j) > 0 && min(j) <= 2 && max(j) >= 2 },
-  { id: "3-4", label: "3 a 4", test: (j) => min(j) > 0 && min(j) <= 4 && max(j) >= 3 },
-  { id: "5-6", label: "5 a 6", test: (j) => min(j) > 0 && min(j) <= 6 && max(j) >= 5 },
-  { id: "7+", label: "7 o más", test: (j) => max(j) >= 7 },
+  { id: "1", label: "Solitario", test: (j) => sirvePara(j, 1, 1) },
+  { id: "2", label: "2 jugadores", test: (j) => sirvePara(j, 2, 2) },
+  { id: "3-4", label: "3 a 4", test: (j) => sirvePara(j, 3, 4) },
+  { id: "5-6", label: "5 a 6", test: (j) => sirvePara(j, 5, 6) },
+  { id: "7+", label: "7 o más", test: (j) => sirvePara(j, 7, 99) },
 ];
+
+function rango(ns: number[]) {
+  const a = Math.min(...ns);
+  const b = Math.max(...ns);
+  return a === b ? `${a}` : `${a}–${b}`;
+}
 
 type Agrupar = "tipo" | "dureza" | "jugadores" | "edad";
 
 function textoJugadores(j: Juego) {
+  if (j.recomendado && j.recomendado.length) {
+    const ideal = j.ideal && j.ideal.length ? ` (ideal ${rango(j.ideal)})` : "";
+    const caja = j.jugadores ? ` · caja ${j.jugadores[1] === null ? `${j.jugadores[0]}+` : rango([j.jugadores[0], j.jugadores[1]])}` : "";
+    return `Recomendado para ${rango(j.recomendado)}${ideal}${caja}`;
+  }
   if (!j.jugadores) return "";
   const [a, b] = j.jugadores;
   if (b === null) return `${a} o más jugadores`;

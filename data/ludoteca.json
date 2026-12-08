@@ -45,7 +45,13 @@
    "adolescentes",
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/173346"
+  "bgg": "https://boardgamegeek.com/boardgame/173346",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "7 Wonders: Architects",
@@ -63,7 +69,18 @@
    "adolescentes",
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/346703"
+  "bgg": "https://boardgamegeek.com/boardgame/346703",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
  },
  {
   "nombre": "A Fake Artist Goes to New York",
@@ -82,7 +99,19 @@
    "adolescentes",
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/135779"
+  "bgg": "https://boardgamegeek.com/boardgame/135779",
+  "ideal": [
+   6,
+   7
+  ],
+  "recomendado": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
  },
  {
   "nombre": "Academia Abstracta",
@@ -113,6 +142,15 @@
   "edades": [
    "adolescentes",
    "adultos"
+  ],
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5
   ]
  },
  {
@@ -131,7 +169,15 @@
    "adultos",
    "adolescentes"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/357563"
+  "bgg": "https://boardgamegeek.com/boardgame/357563",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "All Aboard!",
@@ -147,7 +193,16 @@
   ],
   "descripcion": "Ubicá animales en barcos y equilibrá su peso mientras intentás embarcar conjuntos valiosos.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/402674"
+  "bgg": "https://boardgamegeek.com/boardgame/402674",
+  "ideal": [
+   4,
+   5
+  ],
+  "recomendado": [
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Arboretum",
@@ -162,7 +217,15 @@
   ],
   "descripcion": "Jugá cartas de árboles para formar senderos y decidir qué secuencias puntuarán al final.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/140934"
+  "bgg": "https://boardgamegeek.com/boardgame/140934",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "ArcheOlogic",
@@ -177,7 +240,16 @@
   ],
   "descripcion": "Usá deducción y un visor de pistas para localizar y reconstruir una antigua ciudad subterránea.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/386148"
+  "bgg": "https://boardgamegeek.com/boardgame/386148",
+  "ideal": [
+   1
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Ark Nova",
@@ -192,7 +264,15 @@
   ],
   "descripcion": "Diseñá y administrá un zoológico moderno, alojá animales y financiá proyectos de conservación.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/342942"
+  "bgg": "https://boardgamegeek.com/boardgame/342942",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3
+  ]
  },
  {
   "nombre": "Arkham Horror (3ª edición)",
@@ -207,7 +287,16 @@
    "Narrativo"
   ],
   "descripcion": "Investigadores en el Arkham de 1926 juntan pistas, enfrentan monstruos y cooperan para frenar a un Primigenio antes de que despierte.",
-  "edades": []
+  "edades": [],
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Astérix y compañía",
@@ -235,7 +324,15 @@
   ],
   "descripcion": "Completá patrones de mosaicos con azulejos de colores en una versión compacta de Azul.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/230802"
+  "bgg": "https://boardgamegeek.com/boardgame/230802",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Azul: Pavellón de Verano Mini",
@@ -251,7 +348,16 @@
   ],
   "descripcion": "Elegí azulejos de colores y completá estrellas en tu tablero durante seis rondas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/287954"
+  "bgg": "https://boardgamegeek.com/boardgame/287954",
+  "ideal": [
+   2,
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Bar Bestial",
@@ -267,7 +373,15 @@
   ],
   "descripcion": "Jugá animales con habilidades para avanzar en una fila y conseguir entrar al club.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/165950"
+  "bgg": "https://boardgamegeek.com/boardgame/165950",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Berlin 1960",
@@ -301,7 +415,16 @@
   ],
   "descripcion": "Competí por reunir bichos y aprovechá sus combinaciones en un juego rápido de cartas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/339214"
+  "bgg": "https://boardgamegeek.com/boardgame/339214",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Black Orchestra",
@@ -314,7 +437,17 @@
   "tipos": [
    "Cooperativo"
   ],
-  "edades": []
+  "edades": [],
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Blood Rage",
@@ -332,7 +465,14 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/170216"
+  "bgg": "https://boardgamegeek.com/boardgame/170216",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   3,
+   4
+  ]
  },
  {
   "nombre": "Brass: Birmingham",
@@ -349,7 +489,16 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/224517"
+  "bgg": "https://boardgamegeek.com/boardgame/224517",
+  "ideal": [
+   3,
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Break the Code",
@@ -364,7 +513,15 @@
   ],
   "descripcion": "Deducí el código numérico de la otra persona haciendo preguntas y descartando posibilidades.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/227466"
+  "bgg": "https://boardgamegeek.com/boardgame/227466",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Breton",
@@ -395,7 +552,16 @@
   ],
   "descripcion": "Cultivá, procesá y distribuí café a lo largo de una cadena productiva representada con cartas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/284936"
+  "bgg": "https://boardgamegeek.com/boardgame/284936",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Carcassonne Big Box 6",
@@ -413,7 +579,17 @@
   "edades": [
    "adolescentes"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/230914"
+  "bgg": "https://boardgamegeek.com/boardgame/230914",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Carcassonne Big Box 7",
@@ -431,7 +607,19 @@
   "edades": [
    "adolescentes"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/364405"
+  "bgg": "https://boardgamegeek.com/boardgame/364405",
+  "ideal": [
+   2,
+   3,
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Carrera Loca",
@@ -464,7 +652,15 @@
   ],
   "descripcion": "Combiná personajes del pueblo y del castillo en una cuadrícula para formar combinaciones que den puntos.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/416851"
+  "bgg": "https://boardgamegeek.com/boardgame/416851",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Cat in the Box: Deluxe Edition",
@@ -480,7 +676,15 @@
   ],
   "descripcion": "Jugá bazas sin conocer el palo de tus propias cartas hasta el momento de jugarlas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/345972"
+  "bgg": "https://boardgamegeek.com/boardgame/345972",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Catan",
@@ -495,7 +699,14 @@
   ],
   "descripcion": "Intercambiá recursos, construí caminos y poblados y competí por desarrollar la isla de Catán.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/13"
+  "bgg": "https://boardgamegeek.com/boardgame/13",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   3,
+   4
+  ]
  },
  {
   "nombre": "Catan: Energías",
@@ -511,7 +722,15 @@
   ],
   "descripcion": "Desarrollá Catán mientras elegís entre energía fósil y fuentes limpias, con consecuencias para el futuro.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/408727"
+  "bgg": "https://boardgamegeek.com/boardgame/408727",
+  "ideal": [
+   3,
+   4
+  ],
+  "recomendado": [
+   3,
+   4
+  ]
  },
  {
   "nombre": "Cazabombas",
@@ -531,7 +750,15 @@
    "adolescentes",
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/413246"
+  "bgg": "https://boardgamegeek.com/boardgame/413246",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Cities USA",
@@ -562,7 +789,18 @@
   ],
   "descripcion": "Elegí personajes con poderes secretos y construí distritos para crear la ciudad más prestigiosa.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/478"
+  "bgg": "https://boardgamegeek.com/boardgame/478",
+  "ideal": [
+   5
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
  },
  {
   "nombre": "Ciudadelas (2016)",
@@ -578,7 +816,17 @@
   ],
   "descripcion": "Elegí personajes con poderes secretos y construí distritos para crear la ciudad más prestigiosa.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/205398"
+  "bgg": "https://boardgamegeek.com/boardgame/205398",
+  "ideal": [
+   5
+  ],
+  "recomendado": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
  },
  {
   "nombre": "Clank!: Catacumbas",
@@ -595,7 +843,15 @@
   ],
   "descripcion": "Explorá catacumbas, reuní tesoros y escapá de un dragón con construcción de mazo y riesgo creciente.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/365717"
+  "bgg": "https://boardgamegeek.com/boardgame/365717",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Clase B",
@@ -624,7 +880,15 @@
   ],
   "descripcion": "Adiviná cómo cambiará el valor de las obras de arte y apostá por las pinturas que dominarán el mercado.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/344"
+  "bgg": "https://boardgamegeek.com/boardgame/344",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Codex Naturalis",
@@ -639,7 +903,16 @@
   ],
   "descripcion": "Construí un manuscrito colocando cartas de plantas, animales, insectos y hongos con superposición estratégica.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/314503"
+  "bgg": "https://boardgamegeek.com/boardgame/314503",
+  "ideal": [
+   2,
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Código Enigma",
@@ -655,7 +928,15 @@
   ],
   "descripcion": "Descifrá códigos y resolvé desafíos de lógica en una competencia de deducción numérica.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/209976"
+  "bgg": "https://boardgamegeek.com/boardgame/209976",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Código Secreto",
@@ -672,7 +953,18 @@
   ],
   "descripcion": "Dá pistas de una palabra para que tu equipo encuentre sus agentes antes que el equipo rival.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/178900"
+  "bgg": "https://boardgamegeek.com/boardgame/178900",
+  "ideal": [
+   6,
+   8
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "Código Secreto Duo",
@@ -689,7 +981,13 @@
   ],
   "descripcion": "Cooperá para identificar a todos los agentes usando pistas de una palabra y una cuadrícula compartida.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/224037"
+  "bgg": "https://boardgamegeek.com/boardgame/224037",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "Coffee Rush",
@@ -704,7 +1002,15 @@
   ],
   "descripcion": "Prepará bebidas a toda velocidad para cumplir pedidos y evitar que se acumule la fila de clientes.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/377061"
+  "bgg": "https://boardgamegeek.com/boardgame/377061",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Contame",
@@ -780,7 +1086,16 @@
   ],
   "descripcion": "Ayudá a los enanos a recuperar la montaña mediante colocación de trabajadores, construcción y gestión de recursos.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/429863"
+  "bgg": "https://boardgamegeek.com/boardgame/429863",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Creature Comforts",
@@ -795,7 +1110,16 @@
   ],
   "descripcion": "Planeá el invierno de una familia de animales colocando dados y reuniendo recursos para su hogar.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/304051"
+  "bgg": "https://boardgamegeek.com/boardgame/304051",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Cross Clues",
@@ -811,7 +1135,17 @@
   ],
   "descripcion": "Cooperá para relacionar pistas de palabras y coordenadas en una cuadrícula sin hablar demasiado.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/300753"
+  "bgg": "https://boardgamegeek.com/boardgame/300753",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Daitoshi",
@@ -826,7 +1160,14 @@
   ],
   "descripcion": "Expandí una ciudad industrial impulsada por vapor y gestioná una fábrica en crecimiento.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/402677"
+  "bgg": "https://boardgamegeek.com/boardgame/402677",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3
+  ]
  },
  {
   "nombre": "DANY",
@@ -842,7 +1183,18 @@
   ],
   "descripcion": "Jugá cartas para construir una historia y tratar de descubrir cuál de las personas es DANY.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/265381"
+  "bgg": "https://boardgamegeek.com/boardgame/265381",
+  "ideal": [
+   6,
+   7
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "Darwin's Journey",
@@ -857,7 +1209,16 @@
   ],
   "descripcion": "Acompañá a Darwin en su viaje, explorá lugares y desarrollá conocimientos mediante colocación de trabajadores.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/322289"
+  "bgg": "https://boardgamegeek.com/boardgame/322289",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Deep Sea Adventure",
@@ -872,7 +1233,16 @@
   ],
   "descripcion": "Explorá el fondo del mar por tesoros, pero decidí cuándo regresar antes de que se agote el oxígeno.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/169654"
+  "bgg": "https://boardgamegeek.com/boardgame/169654",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Desafío Vocablos",
@@ -902,7 +1272,15 @@
   ],
   "descripcion": "Disfrutá una propuesta familiar ambientada en la playa, con decisiones sencillas y objetivos compartidos.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/369301"
+  "bgg": "https://boardgamegeek.com/boardgame/369301",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   4
+  ]
  },
  {
   "nombre": "Días de Radio",
@@ -919,7 +1297,15 @@
   ],
   "descripcion": "Creá un programa de radio y narrá historias combinando personajes, sucesos y recursos sonoros.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/139042"
+  "bgg": "https://boardgamegeek.com/boardgame/139042",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Dioses!",
@@ -934,7 +1320,17 @@
   ],
   "descripcion": "Reuní dioses y combiná sus poderes en una competencia de cartas ambientada en la mitología.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/402206"
+  "bgg": "https://boardgamegeek.com/boardgame/402206",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Dixit",
@@ -949,7 +1345,18 @@
   ],
   "descripcion": "Contá historias a partir de ilustraciones y tratá de dar una pista que algunas personas, pero no todas, comprendan.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/39856"
+  "bgg": "https://boardgamegeek.com/boardgame/39856",
+  "ideal": [
+   5,
+   6
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "Dixit: Journey",
@@ -964,7 +1371,16 @@
   ],
   "descripcion": "Sumá nuevas cartas ilustradas para crear pistas y relatos en el universo de Dixit.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/121288"
+  "bgg": "https://boardgamegeek.com/boardgame/121288",
+  "ideal": [
+   5,
+   6
+  ],
+  "recomendado": [
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Dixit: Odyssey",
@@ -979,7 +1395,21 @@
   ],
   "descripcion": "Una edición de Dixit con más cartas y opciones para jugar en grupos numerosos.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/92828"
+  "bgg": "https://boardgamegeek.com/boardgame/92828",
+  "ideal": [
+   6
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
  },
  {
   "nombre": "dnup",
@@ -993,7 +1423,16 @@
   ],
   "descripcion": "Vaciá tu mano bajando tríos o escaleras con cartas de doble número. Del creador de SCOUT.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/432456"
+  "bgg": "https://boardgamegeek.com/boardgame/432456",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Doblete",
@@ -1022,7 +1461,13 @@
   ],
   "descripcion": "Elegí cartas en secreto para disputar duelos y conquistar regiones en un mundo de fantasía.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/447243"
+  "bgg": "https://boardgamegeek.com/boardgame/447243",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "Earthborne Rangers",
@@ -1038,7 +1483,15 @@
   ],
   "descripcion": "Explorá un mundo de fantasía en una campaña narrativa de cartas y aventuras cooperativas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/342900"
+  "bgg": "https://boardgamegeek.com/boardgame/342900",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3
+  ]
  },
  {
   "nombre": "Efemérides Secretas",
@@ -1068,7 +1521,13 @@
   ],
   "descripcion": "Acompañá a Eila en una aventura narrativa en solitario, tomando decisiones y descubriendo una historia.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/293207"
+  "bgg": "https://boardgamegeek.com/boardgame/293207",
+  "ideal": [
+   1
+  ],
+  "recomendado": [
+   1
+  ]
  },
  {
   "nombre": "El Banquete de Odín",
@@ -1087,7 +1546,16 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/177736"
+  "bgg": "https://boardgamegeek.com/boardgame/177736",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "El Camarero",
@@ -1102,7 +1570,19 @@
   ],
   "descripcion": "Movete con rapidez y serví pedidos mientras evitás los errores en una caótica jornada de restaurante.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/273657"
+  "bgg": "https://boardgamegeek.com/boardgame/273657",
+  "ideal": [
+   5,
+   6
+  ],
+  "recomendado": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "Equipazos",
@@ -1134,7 +1614,13 @@
   ],
   "descripcion": "Recreá la Guerra Civil Española en un wargame estratégico de campañas y control territorial.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/31291"
+  "bgg": "https://boardgamegeek.com/boardgame/31291",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "Ethnos",
@@ -1149,7 +1635,17 @@
   ],
   "descripcion": "Reclutá tribus, expandí tu influencia y controlá regiones en una competencia de mayorías.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/206718"
+  "bgg": "https://boardgamegeek.com/boardgame/206718",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Everdell Duo",
@@ -1164,7 +1660,14 @@
   ],
   "descripcion": "Construí un valle de criaturas y edificios en una versión de Everdell diseñada para dos personas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/425005"
+  "bgg": "https://boardgamegeek.com/boardgame/425005",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2
+  ]
  },
  {
   "nombre": "Everdell: Collector's Edition",
@@ -1179,7 +1682,16 @@
   ],
   "descripcion": "Una edición de Everdell con componentes mejorados para construir una ciudad de criaturas del bosque.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/319422"
+  "bgg": "https://boardgamegeek.com/boardgame/319422",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Evergreen",
@@ -1195,7 +1707,16 @@
   ],
   "descripcion": "Plantá árboles y desarrollá ecosistemas para que la vida florezca en todo el planeta.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/363307"
+  "bgg": "https://boardgamegeek.com/boardgame/363307",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Exploding kittens",
@@ -1208,7 +1729,16 @@
    "Party",
    "Cartas y filler"
   ],
-  "edades": []
+  "edades": [],
+  "ideal": [
+   4,
+   5
+  ],
+  "recomendado": [
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Faraway",
@@ -1223,7 +1753,16 @@
   ],
   "descripcion": "Jugá cartas en distintas eras y planificá el orden inverso en que puntuarán tus decisiones.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/385761"
+  "bgg": "https://boardgamegeek.com/boardgame/385761",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Fromage",
@@ -1238,7 +1777,16 @@
   ],
   "descripcion": "Gestioná una granja lechera francesa y producí quesos mediante colocación de trabajadores y planificación.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/384213"
+  "bgg": "https://boardgamegeek.com/boardgame/384213",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Fruit Fight",
@@ -1251,7 +1799,16 @@
   "tipos": [
    "Cartas y filler"
   ],
-  "edades": []
+  "edades": [],
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Gaudí",
@@ -1267,6 +1824,13 @@
   "descripcion": "Descubre la vida y la mente del genio detrás de la revolución modernista.",
   "edades": [
    "adultos"
+  ],
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3
   ]
  },
  {
@@ -1285,7 +1849,16 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/291457"
+  "bgg": "https://boardgamegeek.com/boardgame/291457",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Grab the Mic",
@@ -1315,7 +1888,14 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/182874"
+  "bgg": "https://boardgamegeek.com/boardgame/182874",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3
+  ]
  },
  {
   "nombre": "Great Western Trail: Argentina",
@@ -1331,7 +1911,16 @@
   ],
   "descripcion": "Conducí ganado por las pampas, mejorá tu estancia y llevá tus vacas hasta Buenos Aires.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/364011"
+  "bgg": "https://boardgamegeek.com/boardgame/364011",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Guerra del anillo: El juego de cartas",
@@ -1348,7 +1937,14 @@
   ],
   "descripcion": "Cooperá en una aventura de bazas para completar misiones ambientadas en el universo de Tolkien.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/362944"
+  "bgg": "https://boardgamegeek.com/boardgame/362944",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   4
+  ]
  },
  {
   "nombre": "Guerra del anillo: Segunda edición",
@@ -1365,7 +1961,13 @@
   ],
   "descripcion": "Dirigí a la Comunidad o a Sauron en una guerra estratégica por el destino de la Tierra Media.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/115746"
+  "bgg": "https://boardgamegeek.com/boardgame/115746",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "Hanabi",
@@ -1380,7 +1982,16 @@
   ],
   "descripcion": "Cooperá para lanzar fuegos artificiales, dando pistas sin poder mirar las cartas que tenés.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/98778"
+  "bgg": "https://boardgamegeek.com/boardgame/98778",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Happy Salmon",
@@ -1395,7 +2006,19 @@
   ],
   "descripcion": "Imitá gestos y sonidos a toda velocidad para encontrar parejas y cambiar de cartas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/194626"
+  "bgg": "https://boardgamegeek.com/boardgame/194626",
+  "ideal": [
+   5,
+   6,
+   8
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "Harmonies",
@@ -1410,7 +2033,17 @@
   ],
   "descripcion": "Creá paisajes con losetas y atraé animales que puntúan según la armonía del entorno.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/414317"
+  "bgg": "https://boardgamegeek.com/boardgame/414317",
+  "ideal": [
+   2,
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Heat: Pedal to the Metal",
@@ -1426,7 +2059,19 @@
   ],
   "descripcion": "Corré una carrera de autos gestionando velocidad, curvas, desgaste y mejoras del vehículo.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/366013"
+  "bgg": "https://boardgamegeek.com/boardgame/366013",
+  "ideal": [
+   5,
+   6
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Hegemony: Lead Your Class to Victory",
@@ -1444,7 +2089,15 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/321608"
+  "bgg": "https://boardgamegeek.com/boardgame/321608",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Hellápagos",
@@ -1461,6 +2114,21 @@
   "edades": [
    "adolescentes",
    "adultos"
+  ],
+  "ideal": [
+   7,
+   8,
+   9
+  ],
+  "recomendado": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
   ]
  },
  {
@@ -1495,7 +2163,16 @@
    "adolescentes",
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/284742"
+  "bgg": "https://boardgamegeek.com/boardgame/284742",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Imperium: Classics",
@@ -1512,7 +2189,15 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/318184"
+  "bgg": "https://boardgamegeek.com/boardgame/318184",
+  "ideal": [
+   1,
+   2
+  ],
+  "recomendado": [
+   1,
+   2
+  ]
  },
  {
   "nombre": "Incómodos Invitados 2",
@@ -1528,7 +2213,13 @@
   ],
   "descripcion": "Investigá un asesinato mediante pistas, testimonios y deducción en un caso de misterio competitivo.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/378477"
+  "bgg": "https://boardgamegeek.com/boardgame/378477",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "Inferno",
@@ -1545,7 +2236,17 @@
   "edades": [
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/393165"
+  "bgg": "https://boardgamegeek.com/boardgame/393165",
+  "ideal": [
+   3,
+   4
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Infiltradores",
@@ -1562,7 +2263,16 @@
   ],
   "descripcion": "Agentes que cooperan para identificar y eliminar a los traidores infiltrados dando pistas con sus cartas, a lo largo de 20 misiones.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/353945"
+  "bgg": "https://boardgamegeek.com/boardgame/353945",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Inis",
@@ -1581,7 +2291,15 @@
    "adolescentes",
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/155821"
+  "bgg": "https://boardgamegeek.com/boardgame/155821",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Insider",
@@ -1600,7 +2318,18 @@
    "adolescentes",
    "adultos"
   ],
-  "bgg": "https://boardgamegeek.com/boardgame/206051"
+  "bgg": "https://boardgamegeek.com/boardgame/206051",
+  "ideal": [
+   5,
+   6
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "Invención de Haikus",
@@ -1629,7 +2358,14 @@
   ],
   "descripcion": "Construí un motor de cartas y optimizá recursos en un duelo de civilizaciones para dos.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/327711"
+  "bgg": "https://boardgamegeek.com/boardgame/327711",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2
+  ]
  },
  {
   "nombre": "Jaipur",
@@ -1644,7 +2380,13 @@
   ],
   "descripcion": "Intercambiá mercancías en el mercado y vendé conjuntos de productos para ganar más puntos que tu rival.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/54043"
+  "bgg": "https://boardgamegeek.com/boardgame/54043",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "Jekyll vs. Hyde",
@@ -1659,7 +2401,13 @@
   ],
   "descripcion": "Jugá bazas como Jekyll o Hyde, intentando equilibrar la lucha entre dos identidades.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/297129"
+  "bgg": "https://boardgamegeek.com/boardgame/297129",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2
+  ]
  },
  {
   "nombre": "JinxO",
@@ -1674,7 +2422,17 @@
   ],
   "descripcion": "Respondé consignas y encontrá coincidencias en un juego social de rapidez y asociaciones.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/400495"
+  "bgg": "https://boardgamegeek.com/boardgame/400495",
+  "ideal": [
+   5,
+   6
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7
+  ]
  },
  {
   "nombre": "Journey to the Center of the Earth",
@@ -1689,7 +2447,43 @@
   ],
   "descripcion": "Emprendé una aventura de exploración inspirada en el clásico viaje al centro de la Tierra.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/324246"
+  "bgg": "https://boardgamegeek.com/boardgame/324246",
+  "ideal": [
+   1,
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ]
  },
  {
   "nombre": "Jungo",
@@ -1705,7 +2499,15 @@
   ],
   "descripcion": "Deshacete de cartas formando combinaciones de valores cada vez más altas en una competencia rápida.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/424816"
+  "bgg": "https://boardgamegeek.com/boardgame/424816",
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   3,
+   4,
+   5
+  ]
  },
  {
   "nombre": "Just One",
@@ -1722,7 +2524,17 @@
   ],
   "descripcion": "Dá una pista de una sola palabra para que el grupo adivine la respuesta, sin repetir las de otras personas.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/254640"
+  "bgg": "https://boardgamegeek.com/boardgame/254640",
+  "ideal": [
+   6,
+   7
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7
+  ]
  },
  {
   "nombre": "Karvi",
@@ -1737,7 +2549,15 @@
   ],
   "descripcion": "Navegá y saqueá como un jarl vikingo, administrando acciones y recursos en un tablero de rondel.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/399806"
+  "bgg": "https://boardgamegeek.com/boardgame/399806",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Kienparaké",
@@ -1768,7 +2588,20 @@
   ],
   "descripcion": "Resolvé desafíos de observación y asociación con cartas en una partida rápida y accesible.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/179661"
+  "bgg": "https://boardgamegeek.com/boardgame/179661",
+  "ideal": [
+   3,
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "Knarr",
@@ -1783,7 +2616,15 @@
   ],
   "descripcion": "Reuní vikingos, ampliá tu tripulación y emprendé expediciones para conseguir gloria.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/379629"
+  "bgg": "https://boardgamegeek.com/boardgame/379629",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Kronologic: Paris 1920",
@@ -1798,7 +2639,17 @@
   ],
   "descripcion": "Resuelve un caso de deducción temporal, cruzando pistas sobre sospechosos, lugares y momentos.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/402111"
+  "bgg": "https://boardgamegeek.com/boardgame/402111",
+  "ideal": [
+   2,
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "La Cuenta",
@@ -1814,7 +2665,18 @@
   ],
   "descripcion": "Calculá, intercambiá y resolvé desafíos numéricos en una competencia de agilidad mental.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/437581"
+  "bgg": "https://boardgamegeek.com/boardgame/437581",
+  "ideal": [
+   5,
+   6
+  ],
+  "recomendado": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
  },
  {
   "nombre": "La Katana del Shogun",
@@ -1830,7 +2692,16 @@
   ],
   "descripcion": "Forjá katanas para el shogun, gestioná recursos y cumplí encargos en el Japón feudal.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/319807"
+  "bgg": "https://boardgamegeek.com/boardgame/319807",
+  "ideal": [
+   3
+  ],
+  "recomendado": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "nombre": "Lands of Galzyr",
@@ -1845,7 +2716,15 @@
   ],
   "descripcion": "Explorá un mundo fantástico, seguí historias y tomá decisiones en una aventura narrativa de campaña.",
   "edades": [],
-  "bgg": "https://boardgamegeek.com/boardgame/281474"
+  "bgg": "https://boardgamegeek.com/boardgame/281474",
+  "ideal": [
+   2
+  ],
+  "recomendado": [
+   1,
+   2,
+   3
+  ]
  },
  {
   "nombre": "Lata",
@@ -2299,7 +3178,17 @@
    "Party",
    "Cooperativo"
   ],
-  "edades": []
+  "edades": [],
+  "ideal": [
+   4
+  ],
+  "recomendado": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  },
  {
   "nombre": "Poesía a la Carta: Gustavo Roldán",
