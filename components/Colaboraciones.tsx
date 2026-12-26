@@ -76,7 +76,7 @@ export default function Colaboraciones() {
         {/* CTA */}
         <div className="text-center">
           <a
-            href="#contacto"
+            href="/#contacto"
             className="inline-flex items-center gap-2 text-white font-semibold px-8 py-3.5 rounded-full hover:opacity-90 transition-opacity text-base"
             style={{ backgroundColor: '#B5477A' }}
           >

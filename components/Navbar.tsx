@@ -4,17 +4,16 @@ import { useState, useEffect, useRef } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
 
 const programasItems = [
-  { label: "Club de juegos de mesa", href: "#programa" },
-  { label: "Instituciones privadas y gubernamentales", href: "#instituciones" },
-  { label: "Integración para empresas", href: "#empresas" },
-  { label: "Eventos y cumpleaños", href: "#curaduria" },
+  { label: "Club de juegos de mesa", href: "/programas/club" },
+  { label: "Instituciones y empresas", href: "/programas/instituciones-y-empresas" },
+  { label: "Eventos", href: "/programas/eventos" },
 ];
 
 const links = [
-  { label: "Quiénes somos", href: "#quienes-somos" },
-  { label: "Ludoteca", href: "#ludoteca" },
-  { label: "Colaboraciones", href: "#colaboraciones" },
-  { label: "Portfolio", href: "#portfolio" },
+  { label: "Quiénes somos", href: "/#quienes-somos" },
+  { label: "Ludoteca", href: "/#ludoteca" },
+  { label: "Colaboraciones", href: "/#colaboraciones" },
+  { label: "Portfolio", href: "/#portfolio" },
 ];
 
 export default function Navbar() {
@@ -47,7 +46,7 @@ export default function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
         {/* Logo */}
-        <a href="#hero" className="flex items-center gap-2">
+        <a href="/#hero" className="flex items-center gap-2">
           <img src="/logo-polifonicafooter.png" alt="Polifónica" width={48} height={48} style={{ objectFit: 'contain' }} />
           <span className="font-[family-name:var(--font-playfair)] text-xl font-bold" style={{ color: '#343434' }}>
             Polifónica
@@ -58,7 +57,7 @@ export default function Navbar() {
         <nav className="hidden md:flex items-center gap-6">
           {/* Quiénes somos */}
           <a
-            href="#quienes-somos"
+            href="/#quienes-somos"
             className="text-sm font-medium transition-opacity hover:opacity-70"
             style={{ color: '#B5477A' }}
           >
@@ -143,7 +142,7 @@ export default function Navbar() {
 
           {/* Botón Contacto */}
           <a
-            href="#contacto"
+            href="/#contacto"
             className="text-white text-sm font-semibold px-4 py-2 rounded-full hover:opacity-90 transition-opacity"
             style={{ backgroundColor: '#B5477A' }}
           >
@@ -180,7 +179,7 @@ export default function Navbar() {
           className="md:hidden border-t px-4 py-4 flex flex-col gap-1"
           style={{ backgroundColor: '#F6F3ED', borderColor: '#D2D5F4' }}
         >
-          <a href="#quienes-somos" className="text-sm py-2 font-medium" style={{ color: '#B5477A' }} onClick={() => setMenuOpen(false)}>
+          <a href="/#quienes-somos" className="text-sm py-2 font-medium" style={{ color: '#B5477A' }} onClick={() => setMenuOpen(false)}>
             Quiénes somos
           </a>
 
@@ -213,7 +212,7 @@ export default function Navbar() {
           ))}
 
           <a
-            href="#contacto"
+            href="/#contacto"
             className="mt-3 text-white text-sm font-semibold px-4 py-2 rounded-full text-center hover:opacity-90 transition-opacity"
             style={{ backgroundColor: '#B5477A' }}
             onClick={() => setMenuOpen(false)}

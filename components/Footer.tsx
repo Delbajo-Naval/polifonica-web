@@ -29,7 +29,7 @@ export default function Footer() {
             >
               WhatsApp
             </a>
-            <a href="#contacto" className="hover:underline transition-opacity" style={{ color: '#D2D5F4' }}>
+            <a href="/#contacto" className="hover:underline transition-opacity" style={{ color: '#D2D5F4' }}>
               Contacto
             </a>
           </div>

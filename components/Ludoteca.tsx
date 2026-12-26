@@ -125,7 +125,7 @@ export default function Ludoteca() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <a
-              href="#colaboraciones"
+              href="/#colaboraciones"
               className="text-sm font-semibold px-5 py-2.5 rounded-full text-center border-2 transition-opacity hover:opacity-80"
               style={{ borderColor: '#B5477A', color: '#B5477A' }}
             >
@@ -153,7 +153,7 @@ export default function Ludoteca() {
             Seleccionamos los juegos adecuados y diseñamos la experiencia para tu grupo.
           </p>
           <a
-            href="#programa"
+            href="/programas/club"
             className="inline-block text-sm font-semibold px-7 py-3 rounded-full transition-opacity hover:opacity-90"
             style={{ backgroundColor: '#B5477A', color: '#fff' }}
           >
