@@ -16,20 +16,12 @@ export default function EnLosMedios() {
   }, []);
 
   return (
-    <section
-      id="en-los-medios"
-      className="py-20 sm:py-28"
-      style={{ background: 'linear-gradient(135deg, #D2D5F4 0%, #F6F3ED 55%, #F0E6D3 100%)' }}
-    >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        {/* Header */}
-        <div className="text-center mb-12">
-          <p className="font-semibold text-sm uppercase tracking-widest mb-3" style={{ color: '#B5477A' }}>
+    <div id="en-los-medios">
+      <div>
+        <div className="text-center mb-8">
+          <h3 className="font-[family-name:var(--font-playfair)] text-3xl sm:text-4xl font-bold" style={{ color: '#343434' }}>
             En los medios
-          </p>
-          <h2 className="font-[family-name:var(--font-playfair)] text-4xl sm:text-5xl font-bold" style={{ color: '#343434' }}>
-            Conocé más sobre Polifónica
-          </h2>
+          </h3>
         </div>
 
         <div className="grid md:grid-cols-2 gap-10 items-start">
@@ -111,6 +103,6 @@ export default function EnLosMedios() {
 
         </div>
       </div>
-    </section>
+    </div>
   );
 }

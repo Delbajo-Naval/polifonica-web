@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
 const fotos = [
@@ -28,6 +28,11 @@ const fotos = [
 
 export default function Galeria() {
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const scrollBy = (dir: 1 | -1) => {
+    const el = trackRef.current;
+    if (el) el.scrollBy({ left: dir * el.clientWidth * 0.85, behavior: "smooth" });
+  };
 
   const prev = () => setSelectedIndex((i) => (i === null ? 0 : (i - 1 + fotos.length) % fotos.length));
   const next = () => setSelectedIndex((i) => (i === null ? 0 : (i + 1) % fotos.length));
@@ -47,33 +52,53 @@ export default function Galeria() {
   const current = selectedIndex !== null ? fotos[selectedIndex] : null;
 
   return (
-    <section id="galeria" className="py-20 sm:py-28" style={{ backgroundColor: '#D2D5F4' }}>
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
-          <p className="font-semibold text-sm uppercase tracking-widest mb-3" style={{ color: '#B5477A' }}>
-            Galería
-          </p>
-          <h2 className="font-[family-name:var(--font-playfair)] text-4xl sm:text-5xl font-bold" style={{ color: '#343434' }}>
+    <div id="galeria">
+      <div>
+        <div className="text-center mb-8">
+          <h3 className="font-[family-name:var(--font-playfair)] text-3xl sm:text-4xl font-bold" style={{ color: '#343434' }}>
             Polifónica en imágenes
-          </h2>
+          </h3>
         </div>
 
-        {/* Grid uniforme */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '16px' }}>
-          {fotos.map((foto, i) => (
-            <div
-              key={foto.src}
-              className="rounded-xl overflow-hidden"
-              style={{ aspectRatio: '4/3', cursor: 'pointer' }}
-              onClick={() => setSelectedIndex(i)}
-            >
-              <img
-                src={`/images/galeria-polifonica/${foto.src}`}
-                alt={foto.alt}
-                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: foto.position || 'center', display: 'block' }}
-              />
-            </div>
-          ))}
+        {/* Carrusel */}
+        <div className="relative">
+          <div
+            ref={trackRef}
+            className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2"
+            style={{ scrollbarWidth: 'none' }}
+          >
+            {fotos.map((foto, i) => (
+              <div
+                key={foto.src}
+                className="snap-start shrink-0 rounded-xl overflow-hidden basis-[85%] sm:basis-[46%] lg:basis-[32%]"
+                style={{ aspectRatio: '4/3', cursor: 'pointer' }}
+                onClick={() => setSelectedIndex(i)}
+              >
+                <img
+                  src={`/images/galeria-polifonica/${foto.src}`}
+                  alt={foto.alt}
+                  loading="lazy"
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: foto.position || 'center', display: 'block' }}
+                />
+              </div>
+            ))}
+          </div>
+          <button
+            className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full p-2 text-white hover:opacity-80 transition-opacity"
+            style={{ backgroundColor: 'rgba(52,52,52,0.65)' }}
+            onClick={() => scrollBy(-1)}
+            aria-label="Fotos anteriores"
+          >
+            <ChevronLeft size={24} />
+          </button>
+          <button
+            className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-2 text-white hover:opacity-80 transition-opacity"
+            style={{ backgroundColor: 'rgba(52,52,52,0.65)' }}
+            onClick={() => scrollBy(1)}
+            aria-label="Fotos siguientes"
+          >
+            <ChevronRight size={24} />
+          </button>
         </div>
       </div>
 
@@ -136,6 +161,6 @@ export default function Galeria() {
           )}
         </div>
       )}
-    </section>
+    </div>
   );
 }
