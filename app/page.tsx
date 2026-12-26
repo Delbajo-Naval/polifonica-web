@@ -1,14 +1,10 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import QuienesSomos from "@/components/QuienesSomos";
-import Programa from "@/components/Programa";
-import Instituciones from "@/components/Instituciones";
-import Empresas from "@/components/Empresas";
+import Programas from "@/components/Programas";
 import Colaboraciones from "@/components/Colaboraciones";
-import Curaduria from "@/components/Curaduria";
 import Ludoteca from "@/components/Ludoteca";
-import Galeria from "@/components/Galeria";
-import EnLosMedios from "@/components/EnLosMedios";
+import Portfolio from "@/components/Portfolio";
 import Contacto from "@/components/Contacto";
 import Footer from "@/components/Footer";
 
@@ -19,14 +15,10 @@ export default function Home() {
       <main>
         <Hero />
         <QuienesSomos />
-        <Colaboraciones />
+        <Programas />
         <Ludoteca />
-        <Programa />
-        <Instituciones />
-        <Empresas />
-        <Curaduria />
-        <Galeria />
-        <EnLosMedios />
+        <Colaboraciones />
+        <Portfolio />
         <Contacto />
       </main>
       <Footer />

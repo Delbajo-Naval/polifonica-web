@@ -25,7 +25,7 @@ export default function Curaduria() {
         {/* Header */}
         <div className="text-center mb-12">
           <p className="font-semibold text-sm uppercase tracking-widest mb-3" style={{ color: '#B5477A' }}>
-            Curaduría y animación para eventos
+            Eventos y cumpleaños · Curaduría y animación
           </p>
           <h2 className="font-[family-name:var(--font-playfair)] text-4xl sm:text-5xl font-bold mb-6" style={{ color: '#343434' }}>
             Una propuesta diferente para tu próximo evento

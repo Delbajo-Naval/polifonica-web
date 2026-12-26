@@ -10,8 +10,8 @@ const habilidades = [
 ];
 
 const comoFunciona = [
-  { Icon: CalendarDays, texto: "Encuentros semanales presenciales de 2 a 3 horas" },
-  { Icon: UsersRound, texto: "Grupos de jóvenes de 13 a 17 años" },
+  { Icon: CalendarDays, texto: "Encuentros presenciales de 2 a 3 horas" },
+  { Icon: UsersRound, texto: "Grupos por franja etaria: adolescentes de 13 a 17 años y adultos" },
   { Icon: Dices, texto: "Curaduría especializada de juegos de mesa modernos" },
   { Icon: GraduationCap, texto: "Mediación pedagógica activa — no juego libre" },
   { Icon: Building2, texto: "Implementable en una o múltiples sedes" },
@@ -24,16 +24,34 @@ export default function Programa() {
         {/* Header */}
         <div className="text-center mb-14">
           <p className="font-semibold text-sm uppercase tracking-widest mb-3" style={{ color: '#B5477A' }}>
-            El programa
+            El club
           </p>
           <h2 className="font-[family-name:var(--font-playfair)] text-4xl sm:text-5xl font-bold mb-4" style={{ color: '#343434' }}>
-            Para adolescentes
+            Club de juegos de mesa
           </h2>
           <p className="text-lg max-w-2xl mx-auto leading-relaxed" style={{ color: '#343434', opacity: 0.7 }}>
-            Encuentros presenciales semanales de 2 a 3 horas para jóvenes de 13 a 17 años.
-            Un trayecto a través de partidas de juegos de mesa modernos de complejidad progresiva,
-            con curaduría especializada y mediación pedagógica activa.
+            Un espacio de encuentro para adolescentes y adultos. Un trayecto a través de partidas
+            de juegos de mesa modernos de complejidad progresiva, con curaduría especializada
+            y mediación pedagógica activa.
           </p>
+        </div>
+
+        {/* Franjas etarias */}
+        <div className="grid sm:grid-cols-2 gap-6 mb-12 max-w-4xl mx-auto">
+          <div className="bg-white rounded-2xl p-7 border text-center" style={{ borderColor: '#D2D5F4' }}>
+            <p className="font-semibold text-sm uppercase tracking-widest mb-2" style={{ color: '#B5477A' }}>Adolescentes</p>
+            <h3 className="font-[family-name:var(--font-playfair)] text-2xl font-bold mb-3" style={{ color: '#343434' }}>13 a 17 años</h3>
+            <p className="leading-relaxed" style={{ color: '#343434', opacity: 0.75 }}>
+              El corazón de Polifónica: encuentros presenciales semanales de 2 a 3 horas.
+            </p>
+          </div>
+          <div className="bg-white rounded-2xl p-7 border text-center" style={{ borderColor: '#D2D5F4' }}>
+            <p className="font-semibold text-sm uppercase tracking-widest mb-2" style={{ color: '#B5477A' }}>Adultos</p>
+            <h3 className="font-[family-name:var(--font-playfair)] text-2xl font-bold mb-3" style={{ color: '#343434' }}>Desde los 19 años</h3>
+            <p className="leading-relaxed" style={{ color: '#343434', opacity: 0.75 }}>
+              Encuentros para jugar, pensar estrategias y conocer gente en comunidad, con la misma curaduría y mediación.
+            </p>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-10 items-start">

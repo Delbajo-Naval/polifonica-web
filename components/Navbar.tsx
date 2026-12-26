@@ -4,18 +4,17 @@ import { useState, useEffect, useRef } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
 
 const programasItems = [
-  { label: "Club para adolescentes", href: "#programa" },
+  { label: "Club de juegos de mesa", href: "#programa" },
   { label: "Instituciones privadas y gubernamentales", href: "#instituciones" },
   { label: "Integración para empresas", href: "#empresas" },
-  { label: "Curaduría y animación para eventos", href: "#curaduria" },
+  { label: "Eventos y cumpleaños", href: "#curaduria" },
 ];
 
 const links = [
   { label: "Quiénes somos", href: "#quienes-somos" },
-  { label: "Colaboraciones", href: "#colaboraciones" },
   { label: "Ludoteca", href: "#ludoteca" },
-  { label: "Portfolio", href: "#galeria" },
-  { label: "En los medios", href: "#en-los-medios" },
+  { label: "Colaboraciones", href: "#colaboraciones" },
+  { label: "Portfolio", href: "#portfolio" },
 ];
 
 export default function Navbar() {

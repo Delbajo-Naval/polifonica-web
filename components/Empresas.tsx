@@ -57,7 +57,7 @@ export default function Empresas() {
                 en un entorno donde equivocarse no tiene costo.
               </p>
               <a
-                href="#galeria"
+                href="#contacto"
                 className="inline-flex items-center gap-2 text-white font-semibold px-7 py-3 rounded-full hover:opacity-90 transition-opacity"
                 style={{ backgroundColor: '#B5477A' }}
               >
