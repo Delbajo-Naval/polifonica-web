@@ -4185,5 +4185,219 @@
   ],
   "descripcion": "Bienvenidos a la academia Zondance: aprendé y encadená los pasos de baile de las cartas. De MendoZen y Pegó el Zonda.",
   "edades": []
+ },
+ {
+  "nombre": "Chabyrinthe",
+  "jugadores": [
+   1,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Llevá a los gatitos callejeros a hogares cariñosos recorriendo un laberinto de canaletas que armás con losetas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/33088"
+ },
+ {
+  "nombre": "Citadels Duel",
+  "jugadores": [
+   2,
+   2
+  ],
+  "dureza": "M",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "La versión para dos personas del clásico de intriga y deducción: elegí roles con poderes especiales y construí tu ciudad.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/462402"
+ },
+ {
+  "nombre": "Conejos en el Huerto",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Abstracto"
+  ],
+  "descripcion": "Comé las verduras de la granja antes que tu oponente y esquivá al perro.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/215503"
+ },
+ {
+  "nombre": "Dr. Eureka",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Una carrera de destreza y reflejos para reconfigurar las moléculas en el menor tiempo posible.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/181345"
+ },
+ {
+  "nombre": "Guardianes de la Huerta",
+  "jugadores": [
+   1,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Armá tu propia huerta y aprendé a cuidarla colocando a tus trabajadores.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/465858"
+ },
+ {
+  "nombre": "Hot Streak",
+  "jugadores": [
+   2,
+   99
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party",
+   "Carreras"
+  ],
+  "descripcion": "¿Qué mascota cruza primero la meta? ¿A quién descalifican? Apostá, blufeá y elegí a tu favorita en una carrera de humor.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/446497"
+ },
+ {
+  "nombre": "Isla Grande",
+  "jugadores": [
+   1,
+   2
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Abstracto",
+   "Losetas y puzzle"
+  ],
+  "descripcion": "Armá los patrones de una tierra ancestral donde cada campamento se comparte con tu oponente.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/480369"
+ },
+ {
+  "nombre": "Jardín Japonés",
+  "jugadores": [
+   1,
+   99
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Roll & write"
+  ],
+  "descripcion": "Diseñá un hermoso jardín japonés en este relajante juego de roll & write.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/378329"
+ },
+ {
+  "nombre": "Movies Dígalo con Mímica",
+  "jugadores": [
+   2,
+   6
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Mímica de películas: actuá títulos de cine para que tu equipo los adivine.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/422964"
+ },
+ {
+  "nombre": "Pictionary",
+  "jugadores": [
+   3,
+   16
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Party"
+  ],
+  "descripcion": "Dibujá rápido y adiviná más rápido: en equipos, hacé bocetos para ganar antes de que se acabe el tiempo.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/2281"
+ },
+ {
+  "nombre": "Recreo Arcano",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "M",
+  "tipos": [
+   "Cartas y filler"
+  ],
+  "descripcion": "Un juego veloz de jóvenes magos que compiten por equipos para ganar la Copa del Director.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/387817"
+ },
+ {
+  "nombre": "Scythe",
+  "jugadores": [
+   1,
+   5
+  ],
+  "dureza": "P",
+  "tipos": [
+   "Euro"
+  ],
+  "descripcion": "Cinco facciones se disputan el dominio de una Europa dieselpunk de los años veinte, devastada por la guerra y llena de mechas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/169786"
+ },
+ {
+  "nombre": "Sopa China",
+  "jugadores": [
+   2,
+   4
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Cartas y filler",
+   "Party"
+  ],
+  "descripcion": "Sé la primera persona en tocar la campana: atención y reflejos para reconocer patrones y combinar cartas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/372927"
+ },
+ {
+  "nombre": "Toy Battle",
+  "jugadores": [
+   2,
+   2
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Wargame"
+  ],
+  "descripcion": "Enviá un ejército de juguetes a conquistar territorios en un wargame veloz para dos personas.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/434654"
+ },
+ {
+  "nombre": "Traitors Aboard",
+  "jugadores": [
+   3,
+   8
+  ],
+  "dureza": "L",
+  "tipos": [
+   "Deducción y roles ocultos",
+   "Party"
+  ],
+  "descripcion": "Los piratas llenan el cofre de la tripulación mientras amotinados encubiertos sabotean la recolección.",
+  "edades": [],
+  "bgg": "https://boardgamegeek.com/boardgame/403000"
  }
 ]
