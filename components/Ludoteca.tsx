@@ -115,7 +115,7 @@ export default function Ludoteca() {
         {/* Texto + badge */}
         <div className="text-center mb-14">
           <p className="text-lg leading-relaxed max-w-2xl mx-auto" style={{ color: '#343434', opacity: 0.75 }}>
-            Una colección en permanente crecimiento, con juegos seleccionados para crear experiencias de encuentro, aprendizaje y diversión.
+            Una colección en permanente crecimiento, con más de 250 juegos seleccionados para crear experiencias de encuentro, aprendizaje y diversión.
           </p>
         </div>
 
