@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="absolute top-20 left-10 w-72 h-72 rounded-full blur-3xl pointer-events-none" style={{ backgroundColor: '#D2D5F4', opacity: 0.3 }} />
       <div className="absolute bottom-20 right-10 w-96 h-96 rounded-full blur-3xl pointer-events-none" style={{ backgroundColor: '#FDF0F5', opacity: 0.6 }} />
 
-      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center pt-24 pb-16">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center pt-24 pb-16">
         <h1 className="font-[family-name:var(--font-playfair)] text-5xl sm:text-6xl md:text-7xl font-bold leading-tight mb-6" style={{ color: '#343434' }}>
           Jugamos.{" "}
           <span style={{ color: '#B5477A' }}>Pensamos.</span>
@@ -17,7 +17,7 @@ export default function Hero() {
           Nos encontramos.
         </h1>
 
-        <p className="text-lg sm:text-xl max-w-2xl mx-auto mb-10 leading-relaxed" style={{ color: '#343434', opacity: 0.7 }}>
+        <p className="text-lg sm:text-xl max-w-4xl mx-auto mb-10 leading-relaxed" style={{ color: '#343434', opacity: 0.7 }}>
           Una propuesta que involucra mediación pedagógica profesional
           con juegos de mesa modernos. Encuentros presenciales para adolescentes, adultos,
           instituciones y empresas que eligen el pensamiento estratégico y creativo
@@ -26,7 +26,7 @@ export default function Hero() {
 
 
         {/* Hero image */}
-        <div className="mt-16 mx-auto max-w-3xl">
+        <div className="mt-8 mx-auto max-w-3xl">
           <div className="aspect-[16/11] rounded-2xl overflow-hidden">
             <img
               src="/hero-foto.jpg"
