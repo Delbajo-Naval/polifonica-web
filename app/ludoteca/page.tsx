@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import CatalogoLudoteca from "@/components/CatalogoLudoteca";
-import juegos from "@/data/ludoteca.json";
 
 
 export const metadata: Metadata = {
@@ -12,7 +11,6 @@ export const metadata: Metadata = {
 };
 
 export default function LudotecaPage() {
-  const cuenta = (k: string) => juegos.filter((j) => j.dureza === k).length;
 
   return (
     <div
@@ -36,9 +34,6 @@ export default function LudotecaPage() {
           <h1 className="text-[34px] sm:text-[52px] font-bold leading-[1.05]" style={{ fontFamily: "var(--font-playfair), Georgia, serif", textWrap: "balance" }}>
             Ludoteca Polifónica
           </h1>
-          <p className="mt-2 max-w-[62ch] opacity-95">
-            {juegos.length} juegos en la ludoteca: {cuenta("L")} livianos, {cuenta("M")} medios y {cuenta("P")} pesados. Filtrá por cantidad de jugadores, dureza, grupo etario o tipo de juego.
-          </p>
         </div>
       </header>
 
