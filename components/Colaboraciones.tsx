@@ -19,6 +19,7 @@ const grupos = [
       { src: "/logos/logo-dobleg.png", alt: "DobleG" },
       { src: "/logos/logo-invictvs.png", alt: "Invictvs" },
       { src: "/logos/logo-entelequia.png", alt: "Entelequia" },
+      { src: "/logos/logo-esti3d.jpg", alt: "Esti 3D" },
     ],
   },
   {
@@ -30,12 +31,6 @@ const grupos = [
       { src: "/logos/logo-octaedro.jpg", alt: "Octaedro" },
       { src: "/logos/logo-ajedrez.jpg", alt: "Club del Ajedrez" },
       { src: "/logos/logo-cultura-en-juego.jpg", alt: "Cultura en Juego, encuentro anual de juegos de mesa" },
-    ],
-  },
-  {
-    categoria: "Accesorios para juegos de mesa",
-    logos: [
-      { src: "/logos/logo-esti3d.jpg", alt: "Esti 3D, insertos 3D para juegos de mesa" },
     ],
   },
 ];
