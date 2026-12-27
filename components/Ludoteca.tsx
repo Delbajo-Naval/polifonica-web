@@ -1,7 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import { Zap, Brain, Users, BookOpen, X } from "lucide-react";
+import Link from "next/link";
+import { Zap, Brain, Users, BookOpen } from "lucide-react";
+import juegos from "@/data/ludoteca.json";
+import IMAGENES from "@/data/ludoteca-imagenes.json";
 
 const categorias = [
   {
@@ -26,8 +28,41 @@ const categorias = [
   },
 ];
 
+type JuegoMini = { nombre: string; bgg?: string; imagen?: string };
+
+// Juegos que no se muestran en el mosaico (siguen en el catálogo)
+const FUERA_DEL_MOSAICO = new Set([
+  "Palabrerío", "Contame: Inicios", "Contame", "Vocablos", "Versos Desencontrados: Alfonsina Storni",
+  "Listas las Listas", "Doblete", "Desafío Vocablos", "Ping Pong Literario 2", "Invención de Haikus",
+  "Ping Pong Literario",
+  "Poesía a la Carta: Gustavo Roldán", "Poesía a la Carta: Laura Devetach", "Poesía a la Carta: María Teresa Andruetto",
+  "Vinilos", "El Camarero", "Breton", "Efemérides Secretas", "Contame: Terror", "MATCH!",
+  "¿Qué Hace un Hombre con una Sardina en la Cabeza?",
+]);
+
+// Columnas por tamaño de pantalla (celular / tablet / compu). Las últimas fichas que no completan una fila se ocultan, así nunca quedan huecos.
+const COLUMNAS = { base: 11, sm: 16, lg: 22 };
+
+// Mosaico: una miniatura por cada juego que tiene imagen, mezcladas de forma fija (siempre igual)
+const portadas = (() => {
+  const lista = (juegos as JuegoMini[])
+    .filter((j) => !FUERA_DEL_MOSAICO.has(j.nombre))
+    .map((j) => {
+      const id = j.bgg?.match(/\/(\d+)/)?.[1];
+      const src = j.imagen ?? (id ? (IMAGENES as Record<string, string>)[id] : undefined);
+      return src ? { nombre: j.nombre, src } : null;
+    })
+    .filter((x): x is { nombre: string; src: string } => x !== null);
+  let seed = 7;
+  const azar = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let i = lista.length - 1; i > 0; i--) {
+    const k = Math.floor(azar() * (i + 1));
+    [lista[i], lista[k]] = [lista[k], lista[i]];
+  }
+  return lista;
+})();
+
 export default function Ludoteca() {
-  const [lightbox, setLightbox] = useState(false);
 
   return (
     <section id="ludoteca" className="py-20 sm:py-28" style={{ backgroundColor: '#F6F3ED' }}>
@@ -43,50 +78,45 @@ export default function Ludoteca() {
           </h2>
         </div>
 
-        {/* Imagen hero */}
-        <div className="rounded-2xl overflow-hidden mb-6" style={{ cursor: 'pointer' }} onClick={() => setLightbox(true)}>
-          <img
-            src="/images/ludoteca/ludoteca-estante-2026.jpg"
-            alt="Estante de la ludoteca de Polifónica"
-            style={{ width: '100%', height: '720px', objectFit: 'cover', objectPosition: 'center' }}
-          />
-        </div>
-
-        {/* Lightbox */}
-        {lightbox && (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center p-4"
-            style={{ backgroundColor: 'rgba(0,0,0,0.88)' }}
-            onClick={() => setLightbox(false)}
-          >
-            <button
-              className="absolute top-4 right-4 text-white hover:opacity-70 transition-opacity"
-              onClick={() => setLightbox(false)}
-              aria-label="Cerrar"
-            >
-              <X size={32} />
-            </button>
-            <img
-              src="/images/ludoteca/ludoteca-estante-2026.jpg"
-              alt="Estante de la ludoteca de Polifónica"
-              style={{ maxWidth: '95vw', maxHeight: '92vh', objectFit: 'contain', borderRadius: '12px' }}
-              onClick={(e) => e.stopPropagation()}
-            />
+        {/* Mosaico de juegos: lleva al catálogo */}
+        <Link
+          href="/ludoteca"
+          aria-label="Explorá todos nuestros juegos: ver el catálogo completo de la ludoteca"
+          className="group relative block rounded-2xl overflow-hidden mb-6"
+        >
+          <style>{`
+            @media (max-width: 639px) { .mosaico-juegos > :nth-child(n+${Math.floor(portadas.length / COLUMNAS.base) * COLUMNAS.base + 1}) { display: none; } }
+            @media (min-width: 640px) and (max-width: 1023px) { .mosaico-juegos > :nth-child(n+${Math.floor(portadas.length / COLUMNAS.sm) * COLUMNAS.sm + 1}) { display: none; } }
+            @media (min-width: 1024px) { .mosaico-juegos > :nth-child(n+${Math.floor(portadas.length / COLUMNAS.lg) * COLUMNAS.lg + 1}) { display: none; } }
+          `}</style>
+          <div className="mosaico-juegos grid grid-cols-[repeat(11,minmax(0,1fr))] sm:grid-cols-[repeat(16,minmax(0,1fr))] lg:grid-cols-[repeat(22,minmax(0,1fr))] gap-0.5">
+            {portadas.map((p) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                key={p.src}
+                src={p.src}
+                alt=""
+                loading="lazy"
+                onError={(e) => { e.currentTarget.style.visibility = "hidden"; }}
+                className="w-full aspect-square object-cover"
+              />
+            ))}
           </div>
-        )}
+          <div className="absolute inset-0 flex items-center justify-center transition-colors duration-300 group-hover:bg-[#5A3E6B]/55" style={{ backgroundColor: "rgba(90,62,107,0.18)" }}>
+            <span
+              className="text-sm sm:text-base font-semibold px-6 py-3 rounded-full shadow-lg transition-transform duration-300 group-hover:scale-105"
+              style={{ backgroundColor: "#B5477A", color: "#fff" }}
+            >
+              Explorá todos nuestros juegos →
+            </span>
+          </div>
+        </Link>
 
         {/* Texto + badge */}
         <div className="text-center mb-14">
-          <p className="text-lg leading-relaxed mb-5 max-w-2xl mx-auto" style={{ color: '#343434', opacity: 0.75 }}>
+          <p className="text-lg leading-relaxed max-w-2xl mx-auto" style={{ color: '#343434', opacity: 0.75 }}>
             Una colección en permanente crecimiento, con juegos seleccionados para crear experiencias de encuentro, aprendizaje y diversión.
           </p>
-          <a
-            href="/ludoteca"
-            className="inline-block text-sm font-semibold px-4 py-1.5 rounded-full transition-opacity hover:opacity-75"
-            style={{ backgroundColor: '#D2D5F4', color: '#5A3E6B' }}
-          >
-            Más de 200 juegos: mirá el catálogo →
-          </a>
         </div>
 
         {/* Tarjetas categorías */}
