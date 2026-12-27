@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Fredoka, Nunito_Sans } from "next/font/google";
 import { ArrowLeft } from "lucide-react";
-import CatalogoLudoteca, { Estante } from "@/components/CatalogoLudoteca";
+import CatalogoLudoteca from "@/components/CatalogoLudoteca";
 import juegos from "@/data/ludoteca.json";
 
-const fredoka = Fredoka({ variable: "--font-fredoka", subsets: ["latin"], weight: ["500", "600", "700"] });
-const nunito = Nunito_Sans({ variable: "--font-nunito", subsets: ["latin"], weight: ["400", "600", "700"] });
 
 export const metadata: Metadata = {
   title: "Ludoteca — Polifónica",
@@ -19,8 +16,8 @@ export default function LudotecaPage() {
 
   return (
     <div
-      className={`${fredoka.variable} ${nunito.variable} min-h-screen`}
-      style={{ backgroundColor: "#F3EFFA", color: "#2A2140", fontFamily: "var(--font-nunito), system-ui, sans-serif" }}
+      className={`min-h-screen`}
+      style={{ backgroundColor: "#F3EFFA", color: "#2A2140", fontFamily: "var(--font-plus-jakarta), system-ui, sans-serif" }}
     >
       <header className="px-[max(5vw,16px)] pt-5 pb-8 sm:pb-10" style={{ backgroundColor: "#8E72C9", color: "#fff" }}>
         <div className="max-w-[1240px] mx-auto">
@@ -28,7 +25,7 @@ export default function LudotecaPage() {
             <Link href="/" className="flex items-center gap-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/logo-polifonicafooter.png" alt="Polifónica" width={40} height={40} style={{ objectFit: "contain" }} />
-              <span className="text-xl font-semibold" style={{ fontFamily: "var(--font-fredoka)" }}>
+              <span className="text-xl font-semibold" style={{ fontFamily: "var(--font-playfair), Georgia, serif" }}>
                 Polifónica
               </span>
             </Link>
@@ -36,13 +33,12 @@ export default function LudotecaPage() {
               <ArrowLeft size={16} /> Volver al sitio
             </Link>
           </nav>
-          <h1 className="text-[34px] sm:text-[52px] font-bold leading-[1.05]" style={{ fontFamily: "var(--font-fredoka)", textWrap: "balance" }}>
+          <h1 className="text-[34px] sm:text-[52px] font-bold leading-[1.05]" style={{ fontFamily: "var(--font-playfair), Georgia, serif", textWrap: "balance" }}>
             Ludoteca Polifónica
           </h1>
           <p className="mt-2 max-w-[62ch] opacity-95">
             {juegos.length} juegos en la ludoteca: {cuenta("L")} livianos, {cuenta("M")} medios y {cuenta("P")} pesados. Filtrá por cantidad de jugadores, dureza, grupo etario o tipo de juego.
           </p>
-          <Estante />
         </div>
       </header>
 

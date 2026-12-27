@@ -1,12 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Search, X } from "lucide-react";
+import { Search, X, Dices } from "lucide-react";
 import juegos from "@/data/ludoteca.json";
+import IMAGENES from "@/data/ludoteca-imagenes.json";
 
 type Juego = {
   nombre: string;
   nombreBGG?: string;
+  imagen?: string;
   jugadores: [number, number | null] | null;
   recomendado?: number[];
   ideal?: number[];
@@ -127,15 +129,34 @@ function Fila({ label, children }: { label: string; children: React.ReactNode })
 
 function Tarjeta({ j }: { j: Juego }) {
   const d = j.dureza ? DUREZAS[j.dureza] : null;
+  const [fallo, setFallo] = useState(false);
+  const id = j.bgg?.match(/\/(\d+)/)?.[1];
+  const imagen = j.imagen ?? (id ? (IMAGENES as Record<string, string>)[id] : undefined);
   const meta = [
     textoJugadores(j),
     d ? `${d.label}${j.peso ? ` · peso ${j.peso.toFixed(1)}` : ""}` : "",
   ].filter(Boolean);
   return (
     <article
-      className="rounded-lg p-3 border"
-      style={{ backgroundColor: "#FFFAF1", borderColor: "#E1D8EF", borderLeft: `8px solid ${d ? d.color : "#CFC8DA"}` }}
+      className="rounded-lg border flex overflow-hidden"
+      style={{ backgroundColor: "#FFFAF1", borderColor: "#E1D8EF" }}
     >
+      <div className="w-[132px] shrink-0 flex items-center justify-center p-2" style={{ backgroundColor: "#F3EFFA" }}>
+        {imagen && !fallo ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={imagen}
+            alt={`Caja de ${j.nombre}`}
+            loading="lazy"
+            onError={() => setFallo(true)}
+            className="max-w-full max-h-[120px] object-contain rounded-[4px]"
+          />
+        ) : (
+          <Dices size={32} style={{ color: "#B9A9D9" }} aria-hidden />
+        )}
+      </div>
+      <div className="w-2 shrink-0" style={{ backgroundColor: d ? d.color : "#CFC8DA" }} />
+      <div className="p-3 min-w-0 flex-1">
       <h4 className="text-base font-bold leading-tight" style={{ color: "#2A2140" }}>
         {j.bgg ? (
           <a href={j.bgg} target="_blank" rel="noopener noreferrer" className="hover:underline">
@@ -174,25 +195,8 @@ function Tarjeta({ j }: { j: Juego }) {
           ))}
         </div>
       )}
+      </div>
     </article>
-  );
-}
-
-export function Estante() {
-  const cuenta = (k: "L" | "M" | "P") => JUEGOS.filter((j) => j.dureza === k).length;
-  const claro = { L: "#BFE3C8", M: "#F2D78F", P: "#ECAAAA" } as const;
-  return (
-    <div className="flex h-[72px] mt-6 rounded-[10px] overflow-hidden" style={{ boxShadow: "0 10px 0 -4px rgba(0,0,0,.13)" }} aria-label="La ludoteca por dureza">
-      {(["L", "M", "P"] as const).map((k) => (
-        <div
-          key={k}
-          className="flex items-end px-2.5 py-2 text-sm font-bold whitespace-nowrap overflow-hidden"
-          style={{ flexGrow: cuenta(k), backgroundColor: claro[k], color: "#2A2140" }}
-        >
-          {DUREZAS[k].label} {cuenta(k)}
-        </div>
-      ))}
-    </div>
   );
 }
 
@@ -329,13 +333,13 @@ export default function CatalogoLudoteca() {
       ) : (
         grupos.map(([titulo, lista]) => (
           <section key={titulo} className="mb-9">
-            <h3 className="text-[28px] font-semibold mb-3.5 flex items-baseline gap-2.5 leading-none" style={{ color: "#5B3F9A", fontFamily: "var(--font-fredoka)" }}>
+            <h3 className="text-[28px] font-semibold mb-3.5 flex items-baseline gap-2.5 leading-none" style={{ color: "#5B3F9A", fontFamily: "var(--font-playfair), Georgia, serif" }}>
               {titulo}
-              <span className="text-[15px] font-bold" style={{ color: "#6B5F86", fontFamily: "var(--font-nunito)" }}>
+              <span className="text-[15px] font-bold" style={{ color: "#6B5F86", fontFamily: "var(--font-plus-jakarta), system-ui, sans-serif" }}>
                 {lista.length}
               </span>
             </h3>
-            <div className="grid gap-2.5" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 260px), 1fr))" }}>
+            <div className="grid gap-2.5" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 340px), 1fr))" }}>
               {[...lista]
                 .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
                 .map((j) => (
