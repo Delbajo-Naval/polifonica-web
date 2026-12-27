@@ -4,6 +4,10 @@ const grupos = [
     logos: [
       { src: "/logos/logo-devir.jpg", alt: "Devir Argentina" },
       { src: "/logos/logo-supernoob.png", alt: "SuperNoob Games" },
+      { src: "/logos/logo-pulga-escapista.png", alt: "Pulga Escapista" },
+      { src: "/logos/logo-chimi-juegos.png", alt: "Chimi Juegos" },
+      { src: "/logos/logo-ruibal.png", alt: "Ruibal" },
+      { src: "/logos/logo-buro.png", alt: "Buró" },
     ],
   },
   {
@@ -14,6 +18,7 @@ const grupos = [
       { src: "/logos/logo-michigames.jpg", alt: "Michi Games" },
       { src: "/logos/logo-dobleg.png", alt: "DobleG" },
       { src: "/logos/logo-invictvs.png", alt: "Invictvs" },
+      { src: "/logos/logo-entelequia.png", alt: "Entelequia" },
     ],
   },
   {
@@ -24,6 +29,13 @@ const grupos = [
       { src: "/logos/logo-laplata.jpg", alt: "La Plata Lúdica" },
       { src: "/logos/logo-octaedro.jpg", alt: "Octaedro" },
       { src: "/logos/logo-ajedrez.jpg", alt: "Club del Ajedrez" },
+      { src: "/logos/logo-cultura-en-juego.jpg", alt: "Cultura en Juego, encuentro anual de juegos de mesa" },
+    ],
+  },
+  {
+    categoria: "Accesorios para juegos de mesa",
+    logos: [
+      { src: "/logos/logo-esti3d.jpg", alt: "Esti 3D, insertos 3D para juegos de mesa" },
     ],
   },
 ];
