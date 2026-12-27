@@ -65,7 +65,7 @@ const portadas = (() => {
 export default function Ludoteca() {
 
   return (
-    <section id="ludoteca" className="py-20 sm:py-28" style={{ backgroundColor: '#F6F3ED' }}>
+    <section id="ludoteca" className="py-20 sm:py-28" style={{ background: 'linear-gradient(180deg, #ECE5D8 0%, #F6F3ED 100%)' }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Header */}
