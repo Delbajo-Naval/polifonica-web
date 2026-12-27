@@ -93,7 +93,7 @@ export default function Ludoteca() {
             {portadas.map((p) => (
               // eslint-disable-next-line @next/next/no-img-element
               <img
-                key={p.src}
+                key={`${p.nombre}-${p.src}`}
                 src={p.src}
                 alt=""
                 loading="lazy"
@@ -102,7 +102,7 @@ export default function Ludoteca() {
               />
             ))}
           </div>
-          <div className="absolute inset-0 flex items-center justify-center transition-colors duration-300 group-hover:bg-[#5A3E6B]/55" style={{ backgroundColor: "rgba(90,62,107,0.18)" }}>
+          <div className="absolute inset-0 flex items-center justify-center transition-colors duration-300 group-hover:bg-[#24503A]/55" style={{ backgroundColor: "rgba(36,80,58,0.18)" }}>
             <span
               className="text-sm sm:text-base font-semibold px-6 py-3 rounded-full shadow-lg transition-transform duration-300 group-hover:scale-105"
               style={{ backgroundColor: "#B5477A", color: "#fff" }}
@@ -174,7 +174,7 @@ export default function Ludoteca() {
         {/* Cierre CTA */}
         <div
           className="rounded-2xl px-8 py-12 text-center"
-          style={{ backgroundColor: '#5A3E6B' }}
+          style={{ backgroundColor: '#24503A' }}
         >
           <h3 className="font-[family-name:var(--font-playfair)] text-3xl sm:text-4xl font-bold text-white mb-3">
             ¿Querés que llevemos la ludoteca a tu espacio?

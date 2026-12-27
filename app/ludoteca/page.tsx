@@ -19,7 +19,7 @@ export default function LudotecaPage() {
       className={`min-h-screen`}
       style={{ backgroundColor: "#F3EFFA", color: "#2A2140", fontFamily: "var(--font-plus-jakarta), system-ui, sans-serif" }}
     >
-      <header className="px-[max(5vw,16px)] pt-5 pb-8 sm:pb-10" style={{ backgroundColor: "#8E72C9", color: "#fff" }}>
+      <header className="px-[max(5vw,16px)] pt-5 pb-8 sm:pb-10" style={{ backgroundColor: "#CFE7D3", color: "#183B28" }}>
         <div className="max-w-[1240px] mx-auto">
           <nav className="flex items-center justify-between mb-8">
             <Link href="/" className="flex items-center gap-2">
@@ -44,7 +44,7 @@ export default function LudotecaPage() {
 
       <CatalogoLudoteca />
 
-      <footer className="px-[max(5vw,16px)] py-8" style={{ backgroundColor: "#5B3F9A", color: "#FFFAF1" }}>
+      <footer className="px-[max(5vw,16px)] py-8" style={{ backgroundColor: "#24503A", color: "#FFFAF1" }}>
         <div className="max-w-[1240px] mx-auto flex flex-col sm:flex-row gap-3 items-center justify-between text-sm">
           <span>© {new Date().getFullYear()} Polifónica — Luciana Minadeo</span>
           <Link href="/#contacto" className="font-bold hover:underline">
