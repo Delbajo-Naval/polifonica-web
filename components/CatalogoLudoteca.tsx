@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { Search, X, Dices } from "lucide-react";
 import juegos from "@/data/ludoteca.json";
 import IMAGENES from "@/data/ludoteca-imagenes.json";
+import RANKING from "@/data/ludoteca-ranking.json";
 
 type Juego = {
   nombre: string;
@@ -48,7 +49,6 @@ const DUREZAS: Record<"L" | "M" | "P", { label: string; color: string }> = {
 };
 
 const EDADES: Record<string, string> = {
-  preadolescentes: "Preadolescentes",
   adolescentes: "Adolescentes",
   adultos: "Jóvenes y adultos",
 };
@@ -127,6 +127,14 @@ function Fila({ label, children }: { label: string; children: React.ReactNode })
   );
 }
 
+// Posición en el ranking general de BoardGameGeek (0 = sin ranking)
+function rankingBGG(j: Juego): number {
+  const id = j.bgg?.match(/\/(\d+)/)?.[1];
+  return (id && (RANKING as Record<string, number[]>)[id]?.[0]) || 0;
+}
+
+const TOP_BGG = 100;
+
 function Tarjeta({ j }: { j: Juego }) {
   const d = j.dureza ? DUREZAS[j.dureza] : null;
   const [fallo, setFallo] = useState(false);
@@ -135,6 +143,7 @@ function Tarjeta({ j }: { j: Juego }) {
   const meta = [
     textoJugadores(j),
     d ? `${d.label}${j.peso ? ` · peso ${j.peso.toFixed(1)}` : ""}` : "",
+    rankingBGG(j) ? `BGG #${rankingBGG(j).toLocaleString("es-AR")}` : "",
   ].filter(Boolean);
   return (
     <article
@@ -206,6 +215,7 @@ export default function CatalogoLudoteca() {
   const [durezas, setDurezas] = useState<Set<string>>(new Set());
   const [edades, setEdades] = useState<Set<string>>(new Set());
   const [tipos, setTipos] = useState<Set<string>>(new Set());
+  const [top, setTop] = useState<number | null>(null);
   const [agrupar, setAgrupar] = useState<Agrupar>("tipo");
 
   const busqueda = q.trim().toLowerCase();
@@ -221,12 +231,20 @@ export default function CatalogoLudoteca() {
         if (tipos.size && !j.tipos.some((t) => tipos.has(t))) return false;
         if (edades.size && !j.edades.some((e) => edades.has(e))) return false;
         if (rangos.size && !RANGOS.some((r) => rangos.has(r.id) && r.test(j))) return false;
+        if (top) {
+          const r = rankingBGG(j);
+          if (!(r > 0 && r <= top)) return false;
+        }
         return true;
       }),
-    [busqueda, durezas, tipos, edades, rangos]
+    [busqueda, durezas, tipos, edades, rangos, top]
   );
 
   const grupos = useMemo((): [string, Juego[]][] => {
+    if (top) {
+      const orden = [...filtrados].sort((x, y) => rankingBGG(x) - rankingBGG(y));
+      return [[busqueda ? `Resultados para “${q.trim()}” · Top ${top} BGG` : `Top ${top} de BGG, del 1 al ${top}`, orden]];
+    }
     if (busqueda) return [[`Resultados para “${q.trim()}”`, filtrados]];
     let g: [string, Juego[]][];
     if (agrupar === "dureza")
@@ -236,15 +254,16 @@ export default function CatalogoLudoteca() {
       g = Object.entries(EDADES).map(([k, l]) => [l, filtrados.filter((j) => j.edades.includes(k))]);
     else g = TIPOS.map((t) => [t, filtrados.filter((j) => j.tipos.includes(t))]);
     return g.filter(([, l]) => l.length > 0);
-  }, [agrupar, busqueda, filtrados, q]);
+  }, [agrupar, busqueda, filtrados, q, top]);
 
-  const hayFiltros = q || rangos.size || durezas.size || edades.size || tipos.size;
+  const hayFiltros = q || rangos.size || durezas.size || edades.size || tipos.size || top;
   const limpiar = () => {
     setQ("");
     setRangos(new Set());
     setDurezas(new Set());
     setEdades(new Set());
     setTipos(new Set());
+    setTop(null);
   };
 
   return (
@@ -290,6 +309,9 @@ export default function CatalogoLudoteca() {
               {DUREZAS[k].label}
             </Chip>
           ))}
+          <Chip activo={top === TOP_BGG} onClick={() => setTop(top === TOP_BGG ? null : TOP_BGG)}>
+            Top 100 BGG
+          </Chip>
         </Fila>
         <Fila label="Grupo etario">
           {Object.entries(EDADES).map(([k, l]) => (
@@ -341,7 +363,7 @@ export default function CatalogoLudoteca() {
             </h3>
             <div className="grid gap-2.5" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 340px), 1fr))" }}>
               {[...lista]
-                .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
+                .sort((a, b) => (top ? rankingBGG(a) - rankingBGG(b) : a.nombre.localeCompare(b.nombre, "es")))
                 .map((j) => (
                   <Tarjeta key={j.nombre} j={j} />
                 ))}
